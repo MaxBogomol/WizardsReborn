@@ -21,7 +21,6 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import java.awt.*;
 
 public class SaltTorchItem extends StandingAndWallBlockItem implements IGuiParticleItem {
-
     public SaltTorchItem(Block block, Block wallBlock, Properties properties, Direction attachmentDirection) {
         super(block, wallBlock, properties, attachmentDirection);
     }

@@ -34,7 +34,6 @@ import net.minecraftforge.fluids.capability.IFluidHandler;
 import java.awt.*;
 
 public class WissenWandRenderHandler {
-
     public static Vec3 block = Vec3.ZERO;
     public static Vec3 oldBlock = Vec3.ZERO;
     public static Vec3 nowBlock = Vec3.ZERO;

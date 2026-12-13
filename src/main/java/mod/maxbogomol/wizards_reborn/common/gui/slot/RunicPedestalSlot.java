@@ -9,7 +9,6 @@ import net.minecraftforge.items.IItemHandler;
 import net.minecraftforge.items.SlotItemHandler;
 
 public class RunicPedestalSlot extends SlotItemHandler {
-
     private final RunicPedestalMenu menu;
 
     public RunicPedestalSlot(RunicPedestalMenu runicPedestalMenu, IItemHandler itemHandler, int slot, int xPosition, int yPosition) {

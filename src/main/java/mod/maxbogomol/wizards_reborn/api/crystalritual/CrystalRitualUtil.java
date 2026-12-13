@@ -10,7 +10,6 @@ import net.minecraft.util.GsonHelper;
 import net.minecraft.world.item.ItemStack;
 
 public class CrystalRitualUtil {
-
     public static CrystalRitual deserializeCrystalRitual(JsonObject json) {
         String ritualName = GsonHelper.getAsString(json, "crystal_ritual");
         CrystalRitual ritual = CrystalRitualHandler.getCrystalRitual(ritualName);

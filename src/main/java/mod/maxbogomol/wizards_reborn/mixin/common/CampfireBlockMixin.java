@@ -10,7 +10,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(CampfireBlock.class)
 public class CampfireBlockMixin {
-
     @Inject(method = "isSmokeSource", at = @At("HEAD"), cancellable = true)
     private void wizards_reborn$isSmokeSource(BlockState state, CallbackInfoReturnable<Boolean> cir) {
         if (state.is(WizardsRebornBlockTags.CAMPFIRE_SIGNAL_SMOKE)) {

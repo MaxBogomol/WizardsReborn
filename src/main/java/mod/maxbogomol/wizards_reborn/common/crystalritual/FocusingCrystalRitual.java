@@ -15,7 +15,6 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class FocusingCrystalRitual extends CrystalRitual {
-
     public static Map<CrystalType, LightType> lightRayTypes = new HashMap<>();
 
     public FocusingCrystalRitual(String id) {

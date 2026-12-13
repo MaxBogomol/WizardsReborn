@@ -9,7 +9,7 @@ public enum CargoCarpedPart implements StringRepresentable {
 
     private final String name;
 
-    private CargoCarpedPart(String name) {
+    CargoCarpedPart(String name) {
         this.name = name;
     }
 

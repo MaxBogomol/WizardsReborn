@@ -15,7 +15,6 @@ import net.minecraftforge.network.simple.SimpleChannel;
 import java.util.function.Supplier;
 
 public class ArcanemiconMessagePacket extends ClientPacket {
-
     @Override
     @OnlyIn(Dist.CLIENT)
     public void execute(Supplier<NetworkEvent.Context> context) {

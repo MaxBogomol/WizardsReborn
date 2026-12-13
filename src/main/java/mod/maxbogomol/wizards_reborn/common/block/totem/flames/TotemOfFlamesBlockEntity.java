@@ -31,7 +31,6 @@ import java.awt.*;
 import java.util.Random;
 
 public class TotemOfFlamesBlockEntity extends ExposedBlockSimpleInventory implements TickableBlockEntity {
-
     public Random random = new Random();
 
     public TotemOfFlamesBlockEntity(BlockEntityType<?> type, BlockPos pos, BlockState state) {

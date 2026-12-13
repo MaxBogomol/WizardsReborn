@@ -6,7 +6,6 @@ import net.minecraft.sounds.SoundEvent;
 import net.minecraft.world.level.Level;
 
 public class PipeSoundSpell extends SecretSoundSpell {
-
     public PipeSoundSpell(String id, int points) {
         super(id, points);
     }

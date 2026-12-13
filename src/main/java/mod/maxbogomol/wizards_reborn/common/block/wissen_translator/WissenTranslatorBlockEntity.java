@@ -45,7 +45,6 @@ import java.awt.*;
 import java.util.ArrayList;
 
 public class WissenTranslatorBlockEntity extends ExposedBlockSimpleInventory implements TickableBlockEntity, IWissenBlockEntity, ICooldownBlockEntity, IWissenWandControlledBlockEntity {
-
     public int blockFromX = 0;
     public int blockFromY = 0;
     public int blockFromZ = 0;

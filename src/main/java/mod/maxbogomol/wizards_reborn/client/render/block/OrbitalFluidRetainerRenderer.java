@@ -13,7 +13,6 @@ import net.minecraftforge.fluids.FluidStack;
 import java.util.Random;
 
 public class OrbitalFluidRetainerRenderer implements BlockEntityRenderer<OrbitalFluidRetainerBlockEntity> {
-
     @Override
     public void render(OrbitalFluidRetainerBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         Random random = new Random();

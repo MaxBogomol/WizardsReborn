@@ -17,7 +17,6 @@ import net.minecraft.world.phys.Vec3;
 import java.awt.*;
 
 public class HeartOfNatureSpell extends SelfSpell {
-
     public HeartOfNatureSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.EARTH);

@@ -17,7 +17,6 @@ import net.minecraft.world.level.Level;
 import java.awt.*;
 
 public class EarthChargeSpell extends ChargeSpell {
-
     public EarthChargeSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.EARTH);

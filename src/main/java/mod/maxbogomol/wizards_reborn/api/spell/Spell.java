@@ -197,25 +197,17 @@ public class Spell {
         return 0;
     }
 
-    public void useSpell(Level level, SpellContext spellContext) {
-
-    }
+    public void useSpell(Level level, SpellContext spellContext) {}
 
     public boolean useSpellOn(Level level, SpellContext spellContext) {
         return false;
     }
 
-    public void useSpellTick(Level level, SpellContext spellContext, int remainingUseDuration) {
+    public void useSpellTick(Level level, SpellContext spellContext, int remainingUseDuration) {}
 
-    }
+    public void stopUseSpell(Level level, SpellContext spellContext, int timeLeft) {}
 
-    public void stopUseSpell(Level level, SpellContext spellContext, int timeLeft) {
-
-    }
-
-    public void finishUseSpell(Level level, SpellContext spellContext) {
-
-    }
+    public void finishUseSpell(Level level, SpellContext spellContext) {}
 
     public SpellContext getWandContext(Entity entity, ItemStack stack, InteractionHand hand) {
         return WandSpellContext.getFromWand(entity, stack, hand);
@@ -260,18 +252,14 @@ public class Spell {
         return getWandContext(entity, ItemStack.EMPTY);
     }
 
-    public void entityTick(SpellEntity entity) {
-
-    }
+    public void entityTick(SpellEntity entity) {}
 
     public void onReload(ItemStack stack, Level level, Entity entity, int slot, boolean isSelected) {
         level.playSound(WizardsReborn.proxy.getPlayer(), entity.getX(), entity.getY(), entity.getZ(), WizardsRebornSounds.SPELL_RELOAD.get(), SoundSource.BLOCKS, 0.1f, (float) (1f + ((random.nextFloat() - 0.5D) / 4)));
     }
 
     @OnlyIn(Dist.CLIENT)
-    public void render(SpellEntity entity, float entityYaw, float partialTicks, PoseStack stack, MultiBufferSource buffer, int light) {
-
-    }
+    public void render(SpellEntity entity, float entityYaw, float partialTicks, PoseStack stack, MultiBufferSource buffer, int light) {}
 
     @OnlyIn(Dist.CLIENT)
     public Vec3 getRenderOffset(Entity entity, float partialTicks) {

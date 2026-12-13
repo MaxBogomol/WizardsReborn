@@ -44,7 +44,6 @@ import javax.annotation.Nullable;
 import java.util.stream.Stream;
 
 public class AltarOfDroughtBlock extends HorizontalDirectionalBlock implements EntityBlock, SimpleWaterloggedBlock  {
-
     private static final VoxelShape SHAPE = Stream.of(
             Block.box(3, 0, 3, 13, 2, 13),
             Block.box(5, 2, 5, 11, 3, 11),

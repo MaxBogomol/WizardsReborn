@@ -15,7 +15,6 @@ import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
 
 public class KegRenderer implements BlockEntityRenderer<KegBlockEntity> {
-    
     @Override
     public void render(KegBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         int x = -1;

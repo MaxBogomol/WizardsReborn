@@ -11,7 +11,6 @@ import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
 
 public class TotemOfDisenchantRenderer implements BlockEntityRenderer<TotemOfDisenchantBlockEntity> {
-
     @Override
     public void render(TotemOfDisenchantBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         double ticks = (ClientTickHandler.ticksInGame + partialTicks) / 2;

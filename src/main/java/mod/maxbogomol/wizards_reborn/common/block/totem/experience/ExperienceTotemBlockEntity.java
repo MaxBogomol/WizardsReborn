@@ -20,7 +20,6 @@ import net.minecraftforge.common.extensions.IForgeBlockEntity;
 import java.util.List;
 
 public class ExperienceTotemBlockEntity extends BlockEntityBase implements TickableBlockEntity, IExperienceBlockEntity {
-
     public int experience = 0;
     public int cooldown = 0;
 

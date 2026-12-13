@@ -4,7 +4,6 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.nbt.CompoundTag;
 
 public class WissenItemUtil {
-
     public static int getWissen(ItemStack stack) {
         CompoundTag nbt = stack.getOrCreateTag();
         if (!containsWissen(stack)) return 0;

@@ -14,7 +14,6 @@ import javax.annotation.Nonnull;
 import java.util.stream.Stream;
 
 public class PottedPitcherTurnipBlock extends FlowerPotBlock {
-
     private static final VoxelShape SHAPE = Stream.of(
                     Block.box(5.0D, 0.0D, 5.0D, 11.0D, 6.0D, 11.0D),
                     Block.box(3, 6, 3, 13, 12, 13)

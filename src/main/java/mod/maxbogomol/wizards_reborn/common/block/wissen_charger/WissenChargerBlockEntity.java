@@ -32,7 +32,6 @@ import org.jetbrains.annotations.NotNull;
 import javax.annotation.Nullable;
 
 public class WissenChargerBlockEntity extends ExposedBlockSimpleInventory implements TickableBlockEntity, IWissenBlockEntity, IWissenWandFunctionalBlockEntity {
-
     public int wissen = 0;
     public int cooldown = 0;
     public boolean discharge = false;

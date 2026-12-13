@@ -34,7 +34,6 @@ import javax.annotation.Nonnull;
 import javax.annotation.Nullable;
 
 public class ArcaneIteratorBlock extends HorizontalDirectionalBlock implements EntityBlock, SimpleWaterloggedBlock  {
-
     private static final VoxelShape SHAPE = Block.box(3, 3, 3, 13, 13, 13);
 
     public ArcaneIteratorBlock(Properties properties) {

@@ -24,7 +24,6 @@ import org.jetbrains.annotations.NotNull;
 import javax.annotation.Nonnull;
 
 public class SteamExtractorBlock extends TinyExtractorBaseBlock {
-
     public SteamExtractorBlock(Properties properties) {
         super(properties);
     }

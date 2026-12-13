@@ -20,7 +20,6 @@ import net.minecraft.world.phys.AABB;
 import javax.annotation.Nullable;
 
 public class CargoCarpetBlockEntity extends BlockSimpleInventory implements MenuProvider {
-
     public CargoCarpetBlockEntity(BlockEntityType<?> type, BlockPos pos, BlockState state) {
         super(type, pos, state);
     }

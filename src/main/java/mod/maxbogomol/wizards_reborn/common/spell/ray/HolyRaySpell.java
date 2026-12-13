@@ -19,7 +19,6 @@ import net.minecraft.world.level.Level;
 import java.awt.*;
 
 public class HolyRaySpell extends RaySpell {
-
     public HolyRaySpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.EARTH);

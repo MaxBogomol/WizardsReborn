@@ -14,7 +14,6 @@ import net.minecraft.world.entity.LivingEntity;
 import java.awt.*;
 
 public class RepentanceSpell extends StrikeSpell {
-
     public RepentanceSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.EARTH);

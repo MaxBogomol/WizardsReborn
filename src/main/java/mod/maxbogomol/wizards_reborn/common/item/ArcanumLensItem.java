@@ -30,7 +30,6 @@ import java.util.List;
 import java.util.Random;
 
 public class ArcanumLensItem extends ArcanumItem implements IGuiParticleItem {
-
     private static final Random random = new Random();
 
     public ArcanumLensItem(Properties properties) {

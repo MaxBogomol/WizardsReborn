@@ -16,7 +16,6 @@ import net.minecraft.world.level.Level;
 import java.awt.*;
 
 public class WaterChargeSpell extends ChargeSpell {
-
     public WaterChargeSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.WATER);

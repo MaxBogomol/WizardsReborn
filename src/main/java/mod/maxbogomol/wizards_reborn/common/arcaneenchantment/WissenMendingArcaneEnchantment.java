@@ -15,7 +15,6 @@ import java.awt.*;
 import java.util.List;
 
 public class WissenMendingArcaneEnchantment extends ArcaneEnchantment {
-
     public WissenMendingArcaneEnchantment(String id, int maxLevel) {
         super(id, maxLevel);
     }

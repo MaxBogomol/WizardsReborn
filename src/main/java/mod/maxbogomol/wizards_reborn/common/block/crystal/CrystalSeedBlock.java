@@ -22,7 +22,6 @@ import javax.annotation.Nonnull;
 import javax.annotation.Nullable;
 
 public class CrystalSeedBlock extends Block implements SimpleWaterloggedBlock {
-
     private static final VoxelShape SHAPE = Block.box(7, 0, 7, 9, 2, 9);
 
     public CrystalSeedBlock(Properties properties) {

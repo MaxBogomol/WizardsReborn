@@ -32,7 +32,6 @@ import java.util.List;
 import java.util.Random;
 
 public class TotemOfExperienceAbsorptionBlockEntity extends BlockEntityBase implements TickableBlockEntity, IWissenBlockEntity, IExperienceBlockEntity {
-
     public int wissen = 0;
     public int experience = 0;
     public int cooldown = 0;

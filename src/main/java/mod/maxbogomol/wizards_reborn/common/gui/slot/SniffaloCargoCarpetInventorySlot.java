@@ -6,7 +6,6 @@ import net.minecraftforge.items.IItemHandler;
 import net.minecraftforge.items.SlotItemHandler;
 
 public class SniffaloCargoCarpetInventorySlot extends SlotItemHandler {
-
     public final SniffaloEntity sniffalo;
 
     public SniffaloCargoCarpetInventorySlot(SniffaloEntity sniffalo, IItemHandler itemHandler, int slot, int xPosition, int yPosition) {

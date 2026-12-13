@@ -33,7 +33,6 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class LightUtil {
-
     public static Color standardLightRayColor = new Color(0.886f, 0.811f, 0.549f);
     public static Color standardLensColor = new Color(0.564f, 0.682f, 0.705f);
 

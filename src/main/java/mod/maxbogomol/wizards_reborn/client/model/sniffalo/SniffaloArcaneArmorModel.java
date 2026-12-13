@@ -6,7 +6,6 @@ import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 
 public class SniffaloArcaneArmorModel extends SniffaloArmorModel {
-
     public SniffaloArcaneArmorModel(ModelPart root) {
         super(root);
     }

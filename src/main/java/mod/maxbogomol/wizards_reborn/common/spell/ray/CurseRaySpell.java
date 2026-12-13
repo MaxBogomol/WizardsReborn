@@ -19,7 +19,6 @@ import net.minecraft.world.level.Level;
 import java.awt.*;
 
 public class CurseRaySpell extends RaySpell {
-
     public CurseRaySpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.FIRE);

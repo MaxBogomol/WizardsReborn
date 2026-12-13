@@ -20,7 +20,6 @@ import java.awt.*;
 import java.util.List;
 
 public class CurseAuraSpell extends AuraSpell {
-
     public CurseAuraSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.FIRE);

@@ -31,7 +31,6 @@ import java.awt.*;
 import java.util.List;
 
 public class EngravedWisestoneItem extends BlockItem implements IGuiParticleItem {
-
     public EngravedWisestoneItem(Block block, Properties properties) {
         super(block, properties);
     }

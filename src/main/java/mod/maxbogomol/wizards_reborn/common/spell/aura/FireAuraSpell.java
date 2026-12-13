@@ -21,7 +21,6 @@ import java.awt.*;
 import java.util.List;
 
 public class FireAuraSpell extends AuraSpell {
-
     public FireAuraSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.FIRE);

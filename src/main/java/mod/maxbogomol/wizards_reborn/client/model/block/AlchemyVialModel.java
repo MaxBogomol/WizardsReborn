@@ -6,7 +6,6 @@ import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 
 public class AlchemyVialModel extends CustomBlockModel {
-
     public AlchemyVialModel(ModelPart root) {
         super(root);
     }

@@ -47,7 +47,6 @@ import java.util.stream.Stream;
 import static net.minecraft.world.level.block.state.properties.BlockStateProperties.HORIZONTAL_FACING;
 
 public class KegBlock extends HorizontalDirectionalBlock implements EntityBlock, SimpleWaterloggedBlock  {
-
     private static final VoxelShape SHAPE = Stream.of(
             Block.box(2, 0, 2, 4, 2, 4),
             Block.box(2, 0, 12, 4, 2, 14),

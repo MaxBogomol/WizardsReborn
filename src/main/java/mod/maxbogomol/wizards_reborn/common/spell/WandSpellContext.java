@@ -16,7 +16,6 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.common.ForgeMod;
 
 public class WandSpellContext extends SpellContext {
-
     @Override
     public void setCooldown(Spell spell) {
         spell.setCooldown(getItemStack(), getStats());

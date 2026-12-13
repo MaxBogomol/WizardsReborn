@@ -15,7 +15,6 @@ import net.minecraft.world.level.Level;
 import java.awt.*;
 
 public class VoidRaySpell extends RaySpell {
-
     public VoidRaySpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.VOID);

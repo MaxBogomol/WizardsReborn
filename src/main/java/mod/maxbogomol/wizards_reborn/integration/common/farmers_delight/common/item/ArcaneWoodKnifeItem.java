@@ -15,7 +15,6 @@ import net.minecraft.world.level.Level;
 import java.util.function.Supplier;
 
 public class ArcaneWoodKnifeItem extends ArcaneKnifeItem {
-
     public final ArcaneWoodTools tools;
 
     public ArcaneWoodKnifeItem(Tier tier, float attackDamageModifier, float attackSpeedModifier, Properties properties, Supplier<Item> repairItem) {

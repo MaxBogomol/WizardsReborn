@@ -32,7 +32,6 @@ import java.util.List;
 import java.util.Map;
 
 public class ArcaneEnchantmentUtil {
-
     public static ArcaneEnchantment deserializeArcaneEnchantment(JsonObject json) {
         String enchantmentName = GsonHelper.getAsString(json, "arcane_enchantment");
         ArcaneEnchantment enchantment = ArcaneEnchantmentHandler.getArcaneEnchantment(enchantmentName);

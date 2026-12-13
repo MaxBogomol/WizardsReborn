@@ -8,7 +8,6 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 
 public class PitcherDewItem extends Item {
-
     public PitcherDewItem(Properties properties) {
         super(properties);
     }

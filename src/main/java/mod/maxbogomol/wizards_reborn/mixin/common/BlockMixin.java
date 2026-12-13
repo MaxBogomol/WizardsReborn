@@ -12,7 +12,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(Block.class)
 public abstract class BlockMixin {
-
     @Inject(at = @At("HEAD"), method = "canSupportCenter", cancellable = true)
     private static void wizards_reborn$canSupportCenter(LevelReader level, BlockPos pos, Direction direction, CallbackInfoReturnable<Boolean> cir) {
         if (CrossBaulkBlock.canConnectLantern(level, pos, direction)) {

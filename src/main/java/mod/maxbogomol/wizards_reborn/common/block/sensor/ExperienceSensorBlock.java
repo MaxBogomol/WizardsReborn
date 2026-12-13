@@ -13,7 +13,6 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class ExperienceSensorBlock extends SensorBaseBlock {
-
     public ExperienceSensorBlock(Properties properties) {
         super(properties);
     }

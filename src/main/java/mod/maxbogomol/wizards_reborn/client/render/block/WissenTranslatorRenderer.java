@@ -11,7 +11,6 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.world.phys.Vec3;
 
 public class WissenTranslatorRenderer implements BlockEntityRenderer<WissenTranslatorBlockEntity> {
-
     @Override
     public void render(WissenTranslatorBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         if (WissenUtil.isCanRenderWissenWand()) {

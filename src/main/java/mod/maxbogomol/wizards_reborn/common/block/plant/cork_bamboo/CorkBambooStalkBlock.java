@@ -20,7 +20,6 @@ import net.minecraft.world.level.material.FluidState;
 import javax.annotation.Nullable;
 
 public class CorkBambooStalkBlock extends BambooStalkBlock {
-
     public CorkBambooStalkBlock(Properties builder) {
         super(builder);
     }

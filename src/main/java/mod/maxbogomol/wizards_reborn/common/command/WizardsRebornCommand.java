@@ -36,7 +36,6 @@ import net.minecraft.world.phys.Vec3;
 import java.util.*;
 
 public class WizardsRebornCommand {
-
     public static void register(CommandDispatcher<CommandSourceStack> dispatcher) {
         dispatcher.register(Commands.literal("wizards_reborn")
                 .requires(s -> s.hasPermission(2))

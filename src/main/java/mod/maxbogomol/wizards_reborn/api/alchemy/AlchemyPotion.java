@@ -48,7 +48,5 @@ public class AlchemyPotion {
         return "alchemy_potion." + modId + "." + alchemyPotionId;
     }
 
-    public void apply(ItemStack stack, Level level, LivingEntity livingEntity) {
-
-    }
+    public void apply(ItemStack stack, Level level, LivingEntity livingEntity) {}
 }

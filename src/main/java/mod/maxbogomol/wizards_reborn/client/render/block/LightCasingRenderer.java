@@ -16,7 +16,6 @@ import java.awt.*;
 import java.util.Random;
 
 public class LightCasingRenderer implements BlockEntityRenderer<LightCasingBlockEntity> {
-    
     @Override
     public void render(LightCasingBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         Random random = new Random();

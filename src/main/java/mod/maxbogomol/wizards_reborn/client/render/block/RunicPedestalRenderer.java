@@ -22,7 +22,6 @@ import java.util.List;
 import java.util.Random;
 
 public class RunicPedestalRenderer implements BlockEntityRenderer<RunicPedestalBlockEntity> {
-
     @Override
     public void render(RunicPedestalBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         Random random = new Random();

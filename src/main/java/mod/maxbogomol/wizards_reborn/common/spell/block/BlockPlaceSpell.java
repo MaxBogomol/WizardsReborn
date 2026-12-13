@@ -16,7 +16,6 @@ import net.minecraft.world.phys.AABB;
 import java.util.List;
 
 public class BlockPlaceSpell extends Spell {
-
     public BlockPlaceSpell(String id, int points) {
         super(id, points);
     }

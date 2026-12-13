@@ -21,7 +21,7 @@ import org.joml.Vector3f;
 import java.awt.*;
 
 public class LightRaySpell extends RaySpell {
-    Color color = new Color(0.886f, 0.811f, 0.549f);
+    public static Color color = new Color(0.886f, 0.811f, 0.549f);
 
     public LightRaySpell(String id, int points) {
         super(id, points);

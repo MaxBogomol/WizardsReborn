@@ -6,7 +6,6 @@ import mod.maxbogomol.wizards_reborn.api.light.LightTypeHandler;
 import mod.maxbogomol.wizards_reborn.common.lighttype.*;
 
 public class WizardsRebornLightTypes {
-
     public static final LightType EARTH = new EarthLightType(WizardsReborn.MOD_ID+":earth");
     public static final LightType WATER = new WaterLightType(WizardsReborn.MOD_ID+":water");
     public static final LightType AIR = new AirLightType(WizardsReborn.MOD_ID+":air");

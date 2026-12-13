@@ -25,7 +25,6 @@ import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.concurrent.atomic.AtomicReference;
 
 public class ArcanumDustItem extends ArcanumItem {
-
     private static final Random random = new Random();
 
     public ArcanumDustItem(Properties properties) {

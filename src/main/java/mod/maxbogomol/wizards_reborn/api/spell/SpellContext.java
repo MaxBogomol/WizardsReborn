@@ -144,25 +144,15 @@ public class SpellContext {
         return stats;
     }
 
-    public void setCooldown(Spell spell) {
+    public void setCooldown(Spell spell) {}
 
-    }
+    public void setCooldown(Spell spell, int cost) {}
 
-    public void setCooldown(Spell spell, int cost) {
+    public void removeWissen(Spell spell) {}
 
-    }
+    public void removeWissen(Spell spell, int cost) {}
 
-    public void removeWissen(Spell spell) {
-
-    }
-
-    public void removeWissen(Spell spell, int cost) {
-
-    }
-
-    public void removeWissen(int cost) {
-
-    }
+    public void removeWissen(int cost) {}
 
     public boolean canRemoveWissen(Spell spell) {
         return true;
@@ -176,29 +166,19 @@ public class SpellContext {
         return true;
     }
 
-    public void spellSound(Spell spell) {
+    public void spellSound(Spell spell) {}
 
-    }
+    public void awardStat(Spell spell) {}
 
-    public void awardStat(Spell spell) {
+    public void startUsing(Spell spell) {}
 
-    }
-
-    public void startUsing(Spell spell) {
-
-    }
-
-    public void stopUsing(Spell spell) {
-
-    }
+    public void stopUsing(Spell spell) {}
 
     public CompoundTag getSpellData() {
         return new CompoundTag();
     }
 
-    public void setSpellData(CompoundTag spellData) {
-
-    }
+    public void setSpellData(CompoundTag spellData) {}
 
     public CompoundTag toTag() {
         CompoundTag tag = new CompoundTag();

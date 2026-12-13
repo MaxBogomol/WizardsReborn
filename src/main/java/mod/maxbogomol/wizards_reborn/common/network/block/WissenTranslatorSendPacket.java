@@ -22,7 +22,6 @@ import net.minecraftforge.network.simple.SimpleChannel;
 import java.util.function.Supplier;
 
 public class WissenTranslatorSendPacket extends PositionClientPacket {
-
     public WissenTranslatorSendPacket(double x, double y, double z) {
         super(x, y, z);
     }

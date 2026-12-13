@@ -19,7 +19,7 @@ public enum PipeConnection implements StringRepresentable {
             END
     };
 
-    private PipeConnection(String name, int index, int visualIndex, boolean transfer) {
+    PipeConnection(String name, int index, int visualIndex, boolean transfer) {
         this.name = name;
         this.index = index;
         this.visualIndex = visualIndex;

@@ -42,7 +42,6 @@ import java.util.Iterator;
 import java.util.stream.Stream;
 
 public class CrystalBagItem extends BaseCurioItem implements IBagItem {
-
     public static Color color = new Color(153, 246, 146);
 
     private static final ResourceLocation BELT_TEXTURE = new ResourceLocation(WizardsReborn.MOD_ID,"textures/entity/curio/crystal_bag.png");

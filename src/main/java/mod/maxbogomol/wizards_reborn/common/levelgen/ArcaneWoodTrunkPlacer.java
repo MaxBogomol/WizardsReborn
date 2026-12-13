@@ -19,7 +19,6 @@ import java.util.List;
 import java.util.function.BiConsumer;
 
 public class ArcaneWoodTrunkPlacer extends TrunkPlacer {
-
     public ArcaneWoodTrunkPlacer(int baseHeight, int heightRandA, int heightRandB) {
         super(baseHeight, heightRandA, heightRandB);
     }

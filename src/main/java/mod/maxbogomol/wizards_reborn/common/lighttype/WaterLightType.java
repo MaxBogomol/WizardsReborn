@@ -17,7 +17,6 @@ import net.minecraft.world.phys.Vec3;
 import java.awt.*;
 
 public class WaterLightType extends LightType {
-
     public WaterLightType(String id) {
         super(id);
     }

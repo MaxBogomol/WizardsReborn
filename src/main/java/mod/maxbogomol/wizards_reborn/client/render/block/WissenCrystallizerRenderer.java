@@ -10,7 +10,6 @@ import net.minecraft.client.renderer.blockentity.BlockEntityRenderer;
 import net.minecraft.world.item.ItemDisplayContext;
 
 public class WissenCrystallizerRenderer implements BlockEntityRenderer<WissenCrystallizerBlockEntity> {
-
     @Override
     public void render(WissenCrystallizerBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         Minecraft minecraft = Minecraft.getInstance();

@@ -35,7 +35,6 @@ import java.util.Map;
 import java.util.UUID;
 
 public class SilkSongArcaneEnchantment extends ArcaneEnchantment {
-
     public SilkSongArcaneEnchantment(String id, int maxLevel) {
         super(id, maxLevel);
     }

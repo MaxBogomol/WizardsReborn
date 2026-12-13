@@ -12,7 +12,6 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class LightSensorBlock extends SensorBaseBlock {
-
     public LightSensorBlock(Properties properties) {
         super(properties);
     }

@@ -14,7 +14,6 @@ import javax.annotation.Nonnull;
 import java.util.stream.Stream;
 
 public class GlassFrameBlock extends GlassBlock {
-
     public GlassFrameBlock(Properties properties) {
         super(properties);
     }

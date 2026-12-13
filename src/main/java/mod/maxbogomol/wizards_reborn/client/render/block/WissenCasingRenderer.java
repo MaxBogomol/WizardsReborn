@@ -12,7 +12,6 @@ import net.minecraft.core.Direction;
 import net.minecraft.world.phys.Vec3;
 
 public class WissenCasingRenderer implements BlockEntityRenderer<WissenCasingBlockEntity> {
-
     @Override
     public void render(WissenCasingBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         for (Direction direction : Direction.values()) {

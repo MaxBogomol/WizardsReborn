@@ -9,7 +9,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(Player.class)
 public class PlayerMixin {
-
     @Inject(method = "getFlyingSpeed", at = @At("TAIL"), cancellable = true)
     private void wizards_reborn$getFlyingSpeed(CallbackInfoReturnable<Float> cir) {
         Player self = (Player) ((Object) this);

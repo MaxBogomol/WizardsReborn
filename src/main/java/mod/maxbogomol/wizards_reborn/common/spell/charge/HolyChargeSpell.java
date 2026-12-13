@@ -19,7 +19,6 @@ import net.minecraft.world.level.Level;
 import java.awt.*;
 
 public class HolyChargeSpell extends ChargeSpell {
-
     public HolyChargeSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.EARTH);
@@ -58,7 +57,5 @@ public class HolyChargeSpell extends ChargeSpell {
     }
 
     @Override
-    public void burstEffectEntity(Level level, SpellEntity entity) {
-
-    }
+    public void burstEffectEntity(Level level, SpellEntity entity) {}
 }

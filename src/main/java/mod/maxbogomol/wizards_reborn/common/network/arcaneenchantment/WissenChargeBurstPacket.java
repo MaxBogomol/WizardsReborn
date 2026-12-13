@@ -20,7 +20,6 @@ import java.awt.*;
 import java.util.function.Supplier;
 
 public class WissenChargeBurstPacket extends PositionColorClientPacket {
-
     public WissenChargeBurstPacket(double x, double y, double z, float r, float g, float b, float a) {
         super(x, y, z, r, g, b, a);
     }

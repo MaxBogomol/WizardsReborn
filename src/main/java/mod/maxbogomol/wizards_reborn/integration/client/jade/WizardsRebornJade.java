@@ -15,9 +15,7 @@ public class WizardsRebornJade implements IWailaPlugin {
     public static final ResourceLocation SALT_CAMPFIRE = new ResourceLocation(WizardsReborn.MOD_ID,"salt_campfire");
 
     @Override
-    public void register(IWailaCommonRegistration registration) {
-
-    }
+    public void register(IWailaCommonRegistration registration) {}
 
     @Override
     public void registerClient(IWailaClientRegistration registration) {

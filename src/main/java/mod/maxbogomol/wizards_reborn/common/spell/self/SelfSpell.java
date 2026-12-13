@@ -5,7 +5,6 @@ import mod.maxbogomol.wizards_reborn.api.spell.SpellContext;
 import net.minecraft.world.level.Level;
 
 public class SelfSpell extends Spell {
-
     public SelfSpell(String id, int points) {
         super(id, points);
     }
@@ -33,7 +32,5 @@ public class SelfSpell extends Spell {
         return true;
     }
 
-    public void selfSpell(Level level, SpellContext spellContext) {
-
-    }
+    public void selfSpell(Level level, SpellContext spellContext) {}
 }

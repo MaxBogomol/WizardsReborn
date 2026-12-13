@@ -20,7 +20,6 @@ import net.minecraft.world.phys.Vec3;
 import java.awt.*;
 
 public class NecroticRaySpell extends RaySpell {
-
     public NecroticRaySpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.VOID);

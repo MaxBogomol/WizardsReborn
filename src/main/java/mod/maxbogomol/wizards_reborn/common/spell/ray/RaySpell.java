@@ -189,21 +189,13 @@ public class RaySpell extends Spell {
         hitEndTick(entity, hitResult);
     }
 
-    public void onImpact(Level level, SpellEntity entity, RayHitResult hitResult, Entity target) {
+    public void onImpact(Level level, SpellEntity entity, RayHitResult hitResult, Entity target) {}
 
-    }
+    public void onImpact(Level level, SpellEntity entity, RayHitResult hitResult) {}
 
-    public void onImpact(Level level, SpellEntity entity, RayHitResult hitResult) {
+    public void hitTick(SpellEntity entity, RayHitResult hitResult) {}
 
-    }
-
-    public void hitTick(SpellEntity entity, RayHitResult hitResult) {
-
-    }
-
-    public void hitEndTick(SpellEntity entity, RayHitResult hitResult) {
-
-    }
+    public void hitEndTick(SpellEntity entity, RayHitResult hitResult) {}
 
     public boolean hasBurst(SpellEntity entity) {
         return true;

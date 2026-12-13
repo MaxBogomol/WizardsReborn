@@ -5,7 +5,6 @@ import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.item.Item;
 
 public class FeralFruitItem extends Item {
-
     public FeralFruitItem(Properties properties) {
         super(properties);
     }

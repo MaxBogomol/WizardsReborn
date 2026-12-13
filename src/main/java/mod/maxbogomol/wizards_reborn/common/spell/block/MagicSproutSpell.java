@@ -15,7 +15,6 @@ import net.minecraft.world.level.Level;
 import java.awt.*;
 
 public class MagicSproutSpell extends Spell {
-
     public MagicSproutSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.EARTH);

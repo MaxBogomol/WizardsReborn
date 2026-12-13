@@ -13,7 +13,6 @@ import net.minecraft.world.phys.Vec3;
 import java.util.Optional;
 
 public class SteamCasingRenderer implements BlockEntityRenderer<SteamCasingBlockEntity> {
-
     @Override
     public void render(SteamCasingBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         Optional<Boolean> powered = blockEntity.getLevel().getBlockState(blockEntity.getBlockPos()).getOptionalValue(BlockStateProperties.POWERED);

@@ -40,7 +40,6 @@ import javax.annotation.Nullable;
 import java.util.stream.Stream;
 
 public class ArcaneWorkbenchBlock extends HorizontalDirectionalBlock implements EntityBlock, SimpleWaterloggedBlock  {
-
     private static final VoxelShape SHAPE = Stream.of(
             Block.box(0, 0, 0, 16, 4, 16),
             Block.box(4, 4, 4, 12, 11, 12),

@@ -6,7 +6,6 @@ import net.minecraftforge.items.IItemHandler;
 import net.minecraftforge.items.SlotItemHandler;
 
 public class CrystalBagSlot extends SlotItemHandler {
-
     public CrystalBagSlot(IItemHandler itemHandler, int slot, int xPosition, int yPosition) {
         super(itemHandler, slot, xPosition, yPosition);
     }

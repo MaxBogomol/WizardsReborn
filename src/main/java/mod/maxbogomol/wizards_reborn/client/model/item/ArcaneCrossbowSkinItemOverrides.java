@@ -12,7 +12,6 @@ import net.minecraft.world.item.Items;
 import javax.annotation.Nullable;
 
 public class ArcaneCrossbowSkinItemOverrides extends ArcaneCrossbowItemOverrides {
-
     @Override
     public BakedModel resolve(BakedModel originalModel, ItemStack stack, @Nullable ClientLevel level, @Nullable LivingEntity entity, int seed) {
         ItemSkin skin = ItemSkin.getSkinFromItem(stack);

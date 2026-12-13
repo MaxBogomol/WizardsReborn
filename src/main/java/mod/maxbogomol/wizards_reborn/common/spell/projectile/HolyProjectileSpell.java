@@ -19,7 +19,6 @@ import net.minecraft.world.level.Level;
 import java.awt.*;
 
 public class HolyProjectileSpell extends ProjectileSpell {
-
     public HolyProjectileSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.EARTH);
@@ -53,7 +52,5 @@ public class HolyProjectileSpell extends ProjectileSpell {
     }
 
     @Override
-    public void burstEffectEntity(Level level, SpellEntity entity) {
-
-    }
+    public void burstEffectEntity(Level level, SpellEntity entity) {}
 }

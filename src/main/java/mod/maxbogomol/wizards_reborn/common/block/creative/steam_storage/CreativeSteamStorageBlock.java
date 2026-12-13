@@ -33,7 +33,6 @@ import javax.annotation.Nonnull;
 import javax.annotation.Nullable;
 
 public class CreativeSteamStorageBlock extends Block implements EntityBlock, SimpleWaterloggedBlock, IPipeConnection {
-
     public static final VoxelShape SHAPE = Block.box(4,4,4,12,12,12);
     public static final VoxelShape[] SHAPES = new VoxelShape[729];
 

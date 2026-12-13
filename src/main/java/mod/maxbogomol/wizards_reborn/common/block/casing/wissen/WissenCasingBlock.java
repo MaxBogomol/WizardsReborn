@@ -38,7 +38,6 @@ import javax.annotation.Nonnull;
 import javax.annotation.Nullable;
 
 public class WissenCasingBlock extends CasingBlock implements EntityBlock, SimpleWaterloggedBlock  {
-
     public WissenCasingBlock(Properties properties) {
         super(properties);
         registerDefaultState(defaultBlockState().setValue(BlockStateProperties.WATERLOGGED, false));

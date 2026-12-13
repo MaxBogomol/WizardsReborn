@@ -15,7 +15,6 @@ import net.minecraft.world.level.Level;
 import java.awt.*;
 
 public class VoidProjectileSpell extends ProjectileSpell {
-
     public VoidProjectileSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.VOID);

@@ -51,7 +51,6 @@ import java.util.List;
 import java.util.stream.Stream;
 
 public class OrbitalFluidRetainerBlock extends Block implements EntityBlock, SimpleWaterloggedBlock, IPipeConnection {
-
     private static final VoxelShape SHAPE = Stream.of(
             Block.box(2, 0, 2, 14, 3, 14),
             Block.box(5, 3, 5, 11, 12, 11),

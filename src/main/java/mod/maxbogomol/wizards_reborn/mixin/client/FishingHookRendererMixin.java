@@ -16,7 +16,6 @@ import org.spongepowered.asm.mixin.injection.ModifyVariable;
 
 @Mixin(FishingHookRenderer.class)
 public abstract class FishingHookRendererMixin {
-
     @ModifyVariable(method = "render*", at = @At("STORE"))
     public VertexConsumer wizards_reborn$render(VertexConsumer vertexConsumer, FishingHook entity, float entityYaw, float partialTicks, PoseStack poseStack, MultiBufferSource buffer, int packedLight) {
         Player player = entity.getPlayerOwner();

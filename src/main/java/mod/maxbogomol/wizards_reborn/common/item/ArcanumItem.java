@@ -15,7 +15,6 @@ import net.minecraft.world.level.Level;
 import java.util.Random;
 
 public class ArcanumItem extends Item implements IParticleItem {
-
     private static final Random random = new Random();
 
     public ArcanumItem(Properties properties) {

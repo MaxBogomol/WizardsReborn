@@ -19,7 +19,6 @@ import java.util.List;
 import java.util.Random;
 
 public class WissenUtil {
-
     public static Random random = new Random();
 
     public static int getAddWissenRemain(int currentWissen, int wissen, int maxWissen) {

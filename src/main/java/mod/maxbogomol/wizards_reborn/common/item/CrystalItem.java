@@ -43,7 +43,6 @@ import java.util.List;
 import java.util.Random;
 
 public class CrystalItem extends BlockItem implements IParticleItem, IGuiParticleItem, ICustomBlockEntityDataItem {
-
     private static final Random random = new Random();
 
     public CrystalItem(Block block, Properties properties) {

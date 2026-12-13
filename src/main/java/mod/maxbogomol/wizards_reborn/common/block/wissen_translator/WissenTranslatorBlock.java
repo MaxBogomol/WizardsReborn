@@ -45,7 +45,6 @@ import javax.annotation.Nullable;
 import java.util.stream.Stream;
 
 public class WissenTranslatorBlock extends FaceAttachedHorizontalDirectionalBlock implements EntityBlock, SimpleWaterloggedBlock  {
-
     private static final VoxelShape SHAPE_D = Stream.of(
             Block.box(5, 0, 5, 11, 1, 11),
             Block.box(6, 1, 6, 10, 2, 10),

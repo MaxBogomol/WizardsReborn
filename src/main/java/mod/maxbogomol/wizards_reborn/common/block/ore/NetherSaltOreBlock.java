@@ -13,7 +13,6 @@ import net.minecraft.world.level.block.state.BlockState;
 import javax.annotation.Nonnull;
 
 public class NetherSaltOreBlock extends Block {
-
     public NetherSaltOreBlock(Properties properties) {
         super(properties);
     }

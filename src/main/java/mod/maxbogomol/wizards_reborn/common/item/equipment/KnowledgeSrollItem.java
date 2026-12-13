@@ -27,7 +27,6 @@ import java.util.List;
 import java.util.UUID;
 
 public class KnowledgeSrollItem extends Item {
-
     public KnowledgeSrollItem(Properties properties) {
         super(properties);
     }

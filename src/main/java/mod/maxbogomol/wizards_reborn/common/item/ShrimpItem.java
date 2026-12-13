@@ -12,7 +12,6 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import java.util.List;
 
 public class ShrimpItem extends Item {
-
     public boolean isFried;
 
     public ShrimpItem(Properties properties, boolean isFried) {

@@ -13,7 +13,6 @@ import net.minecraft.world.level.block.state.BlockState;
 import javax.annotation.Nonnull;
 
 public class ArcanumOreBlock extends Block {
-
     public ArcanumOreBlock(Properties properties) {
         super(properties);
     }

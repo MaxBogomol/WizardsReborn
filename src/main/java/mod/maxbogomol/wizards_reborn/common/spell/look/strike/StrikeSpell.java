@@ -163,9 +163,7 @@ public class StrikeSpell extends BlockLookSpell {
         return entity.level().getEntitiesOfClass(Entity.class, new AABB(entity.getX() - distance, entity.getY() - 1, entity.getZ() - distance, entity.getX() + distance, entity.getY() + 3, entity.getZ() + distance));
     }
 
-    public void strikeDamage(SpellEntity entity) {
-
-    }
+    public void strikeDamage(SpellEntity entity) {}
 
     public void strikeEffect(SpellEntity entity) {
         WizardsRebornPacketHandler.sendToTracking(entity.level(), entity.blockPosition(), new StrikeSpellBurstPacket(entity.position(), getColor()));

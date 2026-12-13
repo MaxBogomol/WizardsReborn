@@ -6,7 +6,6 @@ import net.minecraft.sounds.SoundEvent;
 import net.minecraft.world.level.Level;
 
 public class BoomSoundSpell extends SecretSoundSpell {
-
     public BoomSoundSpell(String id, int points) {
         super(id, points);
     }

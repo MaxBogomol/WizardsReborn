@@ -12,7 +12,6 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.material.Fluid;
 
 public class AlchemyPotionUtil {
-
     public static AlchemyPotion deserializeAlchemyPotion(JsonObject json) {
         String potionName = GsonHelper.getAsString(json, "alchemy_potion");
         AlchemyPotion potion = AlchemyPotionHandler.getAlchemyPotion(potionName);

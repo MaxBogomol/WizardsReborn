@@ -14,7 +14,6 @@ import net.minecraft.world.entity.LivingEntity;
 import java.awt.*;
 
 public class RenunciationSpell extends StrikeSpell {
-
     public RenunciationSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.FIRE);

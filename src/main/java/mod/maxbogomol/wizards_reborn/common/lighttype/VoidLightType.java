@@ -17,7 +17,6 @@ import net.minecraft.world.phys.Vec3;
 import java.awt.*;
 
 public class VoidLightType extends LightType {
-
     public VoidLightType(String id) {
         super(id);
     }

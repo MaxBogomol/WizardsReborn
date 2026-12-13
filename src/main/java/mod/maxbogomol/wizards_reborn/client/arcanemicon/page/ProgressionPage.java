@@ -25,7 +25,7 @@ import java.util.Optional;
 public class ProgressionPage extends Page {
     public static final ResourceLocation BACKGROUND = new ResourceLocation(WizardsReborn.MOD_ID, "textures/gui/arcanemicon/progression_page.png");
     public String text, title;
-    List<Knowledge> knowledges;
+    public List<Knowledge> knowledges;
     public int offset = 0;
 
     public ProgressionPage(String textKey, List<Knowledge> knowledges) {

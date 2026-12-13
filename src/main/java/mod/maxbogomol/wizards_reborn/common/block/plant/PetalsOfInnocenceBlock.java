@@ -13,7 +13,6 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class PetalsOfInnocenceBlock extends PinkPetalsBlock {
-
     public PetalsOfInnocenceBlock(Properties properties) {
         super(properties);
     }

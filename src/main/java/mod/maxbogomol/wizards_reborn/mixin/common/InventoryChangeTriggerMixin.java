@@ -12,7 +12,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(InventoryChangeTrigger.class)
 public class InventoryChangeTriggerMixin {
-
     @Inject(method = "trigger*", at = @At("HEAD"))
     private void wizards_reborn$trigger(ServerPlayer player, Inventory inventory, ItemStack stack, CallbackInfo ci) {
         KnowledgeHandler.itemKnowledgeListTrigger(player, stack);

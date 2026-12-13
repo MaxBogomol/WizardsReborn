@@ -288,13 +288,9 @@ public class ChargeSpell extends Spell {
         }
     }
 
-    public void hitTick(SpellEntity entity, RayHitResult hitResult) {
+    public void hitTick(SpellEntity entity, RayHitResult hitResult) {}
 
-    }
-
-    public void hitEndTick(SpellEntity entity, RayHitResult hitResult) {
-
-    }
+    public void hitEndTick(SpellEntity entity, RayHitResult hitResult) {}
 
     public void burstSound(Level level, SpellEntity entity) {
         level.playSound(null, entity.getX(), entity.getY(), entity.getZ(), WizardsRebornSounds.SPELL_BURST.get(), SoundSource.PLAYERS, 0.35f, (1f + ((random.nextFloat() - 0.5f) / 4f)));

@@ -12,7 +12,6 @@ import net.minecraft.world.level.Level;
 import java.awt.*;
 
 public class CrystalGrowthAccelerationCrystalRitual extends CrystalRitual {
-
     public static Color color = new Color(86, 125, 182);
 
     public CrystalGrowthAccelerationCrystalRitual(String id) {

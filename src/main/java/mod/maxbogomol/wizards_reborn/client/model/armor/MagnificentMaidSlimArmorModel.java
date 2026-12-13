@@ -6,7 +6,6 @@ import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 
 public class MagnificentMaidSlimArmorModel extends MagnificentMaidArmorModel {
-
     public MagnificentMaidSlimArmorModel(ModelPart root) {
         super(root);
     }

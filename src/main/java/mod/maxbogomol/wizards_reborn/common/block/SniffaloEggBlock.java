@@ -24,7 +24,6 @@ import net.minecraft.world.phys.Vec3;
 import javax.annotation.Nullable;
 
 public class SniffaloEggBlock extends SnifferEggBlock implements SimpleWaterloggedBlock {
-
     public SniffaloEggBlock(Properties properties) {
         super(properties);
         registerDefaultState(this.stateDefinition.any().setValue(HATCH, Integer.valueOf(0)).setValue(BlockStateProperties.WATERLOGGED, false));

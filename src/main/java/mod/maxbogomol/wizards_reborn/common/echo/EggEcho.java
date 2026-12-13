@@ -16,7 +16,6 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 
 public class EggEcho extends Echo {
-
     public EggEcho(String id) {
         super(id);
     }

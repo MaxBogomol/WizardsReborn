@@ -20,7 +20,6 @@ import net.minecraft.world.phys.Vec3;
 import java.awt.*;
 
 public class AirRaySpell extends RaySpell {
-
     public AirRaySpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.AIR);

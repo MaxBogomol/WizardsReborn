@@ -15,7 +15,6 @@ import java.awt.*;
 import java.util.Random;
 
 public class CrystalGrowthRenderer implements BlockEntityRenderer<CrystalGrowthBlockEntity> {
-
     @Override
     public void render(CrystalGrowthBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         Random random = new Random();

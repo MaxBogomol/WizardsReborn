@@ -46,7 +46,6 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class CrystalBlockEntity extends BlockSimpleInventory implements TickableBlockEntity, ILightBlockEntity, ICooldownBlockEntity, IWissenWandFunctionalBlockEntity, IWissenWandControlledBlockEntity, IItemResultBlockEntity {
-
     public int blockToX = 0;
     public int blockToY = 0;
     public int blockToZ = 0;

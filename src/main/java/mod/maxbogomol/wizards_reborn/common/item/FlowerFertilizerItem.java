@@ -14,7 +14,6 @@ import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.common.util.FakePlayerFactory;
 
 public class FlowerFertilizerItem extends BoneMealItem {
-
     public FlowerFertilizerItem(Properties properties) {
         super(properties);
     }

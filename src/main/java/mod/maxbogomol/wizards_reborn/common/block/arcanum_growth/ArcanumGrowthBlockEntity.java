@@ -18,7 +18,6 @@ import net.minecraft.world.phys.Vec3;
 import java.util.ArrayList;
 
 public class ArcanumGrowthBlockEntity extends BlockEntityBase implements TickableBlockEntity, ILightBlockEntity, IGrowableCrystal {
-
     public int light = 0;
     public int growingTicks = 0;
     public float growingPower = 0;

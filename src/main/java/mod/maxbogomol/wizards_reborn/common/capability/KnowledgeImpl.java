@@ -117,9 +117,7 @@ public class KnowledgeImpl implements IKnowledge, INBTSerializable<CompoundTag> 
     }
 
     @Override
-    public void setSpellSetCustomName(int id, String name) {
-
-    }
+    public void setSpellSetCustomName(int id, String name) {}
 
     @Override
     public boolean isSpellInSet(int id, int spellId) {

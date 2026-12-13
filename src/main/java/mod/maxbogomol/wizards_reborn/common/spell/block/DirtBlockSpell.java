@@ -16,7 +16,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class DirtBlockSpell extends BlockPlaceSpell {
-    List<Block> blockList = new ArrayList<>();
+    public List<Block> blockList = new ArrayList<>();
 
     public DirtBlockSpell(String id, int points) {
         super(id, points);

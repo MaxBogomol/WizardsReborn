@@ -13,7 +13,6 @@ import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
 
 public class SaltCampfireRenderer implements BlockEntityRenderer<SaltCampfireBlockEntity> {
-
     @Override
     public void render(SaltCampfireBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         Direction direction = blockEntity.getBlockState().getValue(SaltCampfireBlock.FACING);

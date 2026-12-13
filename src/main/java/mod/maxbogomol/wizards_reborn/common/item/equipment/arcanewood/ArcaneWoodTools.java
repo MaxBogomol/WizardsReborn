@@ -16,7 +16,6 @@ import net.minecraft.world.level.Level;
 import java.util.function.Supplier;
 
 public class ArcaneWoodTools {
-
     public final Supplier<Item> repairItem;
 
     public ArcaneWoodTools(Supplier<Item> repairItem) {

@@ -7,7 +7,6 @@ import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class CreativeWissenStorageBlockEntity extends WissenCellBlockEntity {
-
     public CreativeWissenStorageBlockEntity(BlockEntityType<?> type, BlockPos pos, BlockState blockState) {
         super(type, pos, blockState);
     }
@@ -38,17 +37,11 @@ public class CreativeWissenStorageBlockEntity extends WissenCellBlockEntity {
     }
 
     @Override
-    public void setWissen(int wissen) {
-
-    }
+    public void setWissen(int wissen) {}
 
     @Override
-    public void addWissen(int wissen) {
-
-    }
+    public void addWissen(int wissen) {}
 
     @Override
-    public void removeWissen(int wissen) {
-
-    }
+    public void removeWissen(int wissen) {}
 }

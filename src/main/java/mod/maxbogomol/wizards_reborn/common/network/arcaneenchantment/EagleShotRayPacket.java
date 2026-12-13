@@ -21,7 +21,6 @@ import java.awt.*;
 import java.util.function.Supplier;
 
 public class EagleShotRayPacket extends ThreePositionColorClientPacket {
-
     public EagleShotRayPacket(double x1, double y1, double z1, double x2, double y2, double z2, double x3, double y3, double z3, float r, float g, float b, float a) {
         super(x1, y1, z1, x2, y2, z2, x3, y3, z3, r, g, b, a);
     }

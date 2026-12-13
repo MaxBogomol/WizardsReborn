@@ -30,7 +30,6 @@ import javax.annotation.Nullable;
 import java.util.stream.Stream;
 
 public class TotemBaseBlock extends Block implements SimpleWaterloggedBlock {
-
     private static final VoxelShape SHAPE = Stream.of(
             Block.box(3, 0, 3, 13, 2, 13),
             Block.box(4, 2, 4, 12, 16, 12)

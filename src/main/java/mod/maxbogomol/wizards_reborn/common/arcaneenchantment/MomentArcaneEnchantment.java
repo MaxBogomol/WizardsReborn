@@ -17,7 +17,6 @@ import net.minecraft.world.level.Level;
 import java.awt.*;
 
 public class MomentArcaneEnchantment extends ArcaneEnchantment {
-
     public MomentArcaneEnchantment(String id, int maxLevel) {
         super(id, maxLevel);
     }

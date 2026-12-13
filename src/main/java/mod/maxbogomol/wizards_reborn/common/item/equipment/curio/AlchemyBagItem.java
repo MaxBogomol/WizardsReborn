@@ -42,7 +42,6 @@ import java.util.Iterator;
 import java.util.stream.Stream;
 
 public class AlchemyBagItem extends BaseCurioItem implements IBagItem {
-    
     public static Color color = new Color(108, 170, 231);
 
     private static final ResourceLocation BELT_TEXTURE = new ResourceLocation(WizardsReborn.MOD_ID,"textures/entity/curio/alchemy_bag.png");

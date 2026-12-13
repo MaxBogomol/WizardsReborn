@@ -32,7 +32,6 @@ import net.minecraftforge.common.extensions.IForgeItem;
 import java.util.function.Consumer;
 
 public class InventorWizardArmorItem extends ArcaneArmorItem implements IForgeItem {
-
     public InventorWizardArmorItem(ArmorMaterial material, ArmorItem.Type type, Properties properties) {
         super(material, type, properties);
         arcaneEnchantmentTypes.add(ArcaneEnchantmentTypes.MAGIC_ARMOR);

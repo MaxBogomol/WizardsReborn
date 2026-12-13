@@ -19,7 +19,6 @@ import net.minecraft.world.phys.Vec3;
 import java.awt.*;
 
 public class AirImpactSpell extends EntityLookSpell {
-
     public static StrikeSpellItemAnimation animation = new StrikeSpellItemAnimation();
 
     public AirImpactSpell(String id, int points) {

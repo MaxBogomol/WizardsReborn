@@ -22,7 +22,6 @@ import java.awt.*;
 import java.util.List;
 
 public class SplitArcaneEnchantment extends ArcaneEnchantment {
-
     public SplitArcaneEnchantment(String id, int maxLevel) {
         super(id, maxLevel);
     }

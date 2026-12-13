@@ -16,7 +16,6 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class ArcaneFoodItem extends Item {
-
     public int nourishmentTick = 0;
     public int nourishmentLevel = 0;
     public int comfortTick = 0;

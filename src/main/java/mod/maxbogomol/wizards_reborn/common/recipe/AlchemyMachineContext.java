@@ -6,7 +6,6 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.fluids.capability.IFluidHandler;
 
 public class AlchemyMachineContext implements Container {
-
     public IFluidHandler[] fluids;
     public Container container;
 

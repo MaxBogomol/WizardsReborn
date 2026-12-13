@@ -16,7 +16,6 @@ import vectorwing.farmersdelight.common.block.RichSoilBlock;
 
 @Mixin(RichSoilBlock.class)
 public abstract class RichSoilBlockMixin implements IMixinConfigPlugin {
-
     @Override
     public boolean shouldApplyMixin(String targetClassName, String mixinClassName) {
         if (mixinClassName.startsWith("vectorwing.farmersdelight.common.block.RichSoilBlock")) {

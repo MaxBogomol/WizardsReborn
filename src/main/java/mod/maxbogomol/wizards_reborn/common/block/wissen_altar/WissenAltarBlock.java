@@ -43,7 +43,6 @@ import javax.annotation.Nullable;
 import java.util.stream.Stream;
 
 public class WissenAltarBlock extends HorizontalDirectionalBlock implements EntityBlock, SimpleWaterloggedBlock  {
-
     private static final VoxelShape SHAPE = Stream.of(
             Block.box(5, 13, 5, 11, 14, 11),
             Block.box(2, 11, 2, 14, 13, 14),

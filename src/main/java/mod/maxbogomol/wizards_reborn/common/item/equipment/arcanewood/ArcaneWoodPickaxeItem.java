@@ -15,7 +15,6 @@ import net.minecraft.world.level.Level;
 import java.util.function.Supplier;
 
 public class ArcaneWoodPickaxeItem extends ArcanePickaxeItem {
-
     public final ArcaneWoodTools tools;
 
     public ArcaneWoodPickaxeItem(Tier tier, int attackDamageModifier, float attackSpeedModifier, Properties properties, Supplier<Item> repairItem) {

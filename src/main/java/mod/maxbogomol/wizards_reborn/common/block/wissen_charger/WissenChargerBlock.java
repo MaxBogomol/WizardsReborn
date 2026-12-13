@@ -44,7 +44,6 @@ import javax.annotation.Nullable;
 import java.util.stream.Stream;
 
 public class WissenChargerBlock extends HorizontalDirectionalBlock implements EntityBlock, SimpleWaterloggedBlock  {
-
     private static final VoxelShape SHAPE = Stream.of(
             Block.box(5, 0, 5, 11, 5, 11),
             Block.box(3, 5, 3, 13, 9, 13),

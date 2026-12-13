@@ -13,7 +13,6 @@ import net.minecraft.world.item.ItemDisplayContext;
 import java.util.Random;
 
 public class FluidSensorRenderer implements BlockEntityRenderer<FluidSensorBlockEntity> {
-
     @Override
     public void render(FluidSensorBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         Random random = new Random();

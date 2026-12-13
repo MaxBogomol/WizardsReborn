@@ -64,9 +64,7 @@ public class KnowledgePostProcess extends PostProcess {
     }
 
     @Override
-    public void afterProcess() {
-
-    }
+    public void afterProcess() {}
 
     @Override
     public boolean isScreen() {

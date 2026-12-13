@@ -9,7 +9,6 @@ import net.minecraft.client.renderer.blockentity.BlockEntityRenderer;
 import net.minecraft.world.item.ItemDisplayContext;
 
 public class CreativeWissenStorageRenderer implements BlockEntityRenderer<CreativeWissenStorageBlockEntity> {
-
     @Override
     public void render(CreativeWissenStorageBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         Minecraft minecraft = Minecraft.getInstance();

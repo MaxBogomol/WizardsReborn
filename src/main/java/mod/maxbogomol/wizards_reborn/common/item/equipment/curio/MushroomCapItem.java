@@ -14,7 +14,6 @@ import top.theillusivec4.curios.api.type.capability.ICurio;
 import javax.annotation.Nonnull;
 
 public class MushroomCapItem extends BaseCurioItem {
-
     public static MushroomCapColor BROWN_MUSHROOM = new MushroomCapColor("brown_mushroom_cap");
     public static MushroomCapColor RED_MUSHROOM = new MushroomCapColor("red_mushroom_cap");
     public static MushroomCapColor CRIMSON_FUNGUS = new MushroomCapColor("crimson_fungus_cap");

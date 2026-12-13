@@ -19,7 +19,6 @@ import net.minecraft.world.phys.Vec3;
 import java.awt.*;
 
 public class IrritationSpell extends EntityLookSpell {
-
     public IrritationSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.VOID);

@@ -17,7 +17,6 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
 public class CenturialHopVinesBlock extends CaveVinesBlock {
-
     private static final VoxelShape SHAPE = Block.box(2, 0, 2, 14, 16, 14);
 
     public CenturialHopVinesBlock(Properties properties) {

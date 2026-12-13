@@ -15,7 +15,6 @@ import net.minecraft.world.phys.Vec3;
 import java.awt.*;
 
 public class SoundSpell extends Spell {
-
     public SoundSpell(String id, int points) {
         super(id, points);
     }
@@ -47,7 +46,5 @@ public class SoundSpell extends Spell {
     }
 
     @Override
-    public void onReload(ItemStack stack, Level level, Entity entity, int slot, boolean isSelected) {
-
-    }
+    public void onReload(ItemStack stack, Level level, Entity entity, int slot, boolean isSelected) {}
 }

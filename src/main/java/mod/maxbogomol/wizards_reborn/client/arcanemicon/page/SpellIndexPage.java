@@ -22,7 +22,7 @@ import java.util.Optional;
 
 public class SpellIndexPage extends Page {
     public static final ResourceLocation BACKGROUND = new ResourceLocation(WizardsReborn.MOD_ID, "textures/gui/arcanemicon/spell_index_page.png");
-    SpellIndexEntry[] entries;
+    public SpellIndexEntry[] entries;
 
     public SpellIndexPage(SpellIndexEntry... pages) {
         super(BACKGROUND);

@@ -19,7 +19,6 @@ import net.minecraft.world.level.block.state.properties.BambooLeaves;
 import javax.annotation.Nullable;
 
 public class CorkBambooSaplingBlock extends BambooSaplingBlock {
-
     public CorkBambooSaplingBlock(Properties builder) {
         super(builder);
     }

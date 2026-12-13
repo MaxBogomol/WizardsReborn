@@ -7,7 +7,6 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 
 public class EchoEggKnowledge extends ItemKnowledge {
-
     public EchoEggKnowledge(String id, boolean articles, int points, Item item) {
         super(id, articles, points, item);
     }

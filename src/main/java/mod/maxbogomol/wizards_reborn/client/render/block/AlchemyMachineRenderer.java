@@ -11,7 +11,6 @@ import net.minecraft.client.renderer.blockentity.BlockEntityRenderer;
 import net.minecraft.world.phys.Vec3;
 
 public class AlchemyMachineRenderer implements BlockEntityRenderer<AlchemyMachineBlockEntity> {
-
     @Override
     public void render(AlchemyMachineBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         if (WissenUtil.isCanRenderWissenWand()) {

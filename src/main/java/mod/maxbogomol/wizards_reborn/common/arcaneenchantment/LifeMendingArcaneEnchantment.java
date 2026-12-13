@@ -14,7 +14,6 @@ import net.minecraft.world.level.Level;
 import java.awt.*;
 
 public class LifeMendingArcaneEnchantment extends ArcaneEnchantment {
-
     public LifeMendingArcaneEnchantment(String id, int maxLevel) {
         super(id, maxLevel);
     }

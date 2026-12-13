@@ -16,7 +16,6 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import java.awt.*;
 
 public class CapitalistSkin extends ItemSkin {
-
     public CapitalistSkin(String id, Color color) {
         super(id, color);
     }

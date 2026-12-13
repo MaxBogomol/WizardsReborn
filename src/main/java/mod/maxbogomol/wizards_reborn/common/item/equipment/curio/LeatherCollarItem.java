@@ -44,7 +44,6 @@ import java.util.List;
 import java.util.*;
 
 public class LeatherCollarItem extends BaseCurioItem implements IGuiParticleItem {
-
     private static final ResourceLocation COLLAR_TEXTURE = new ResourceLocation(WizardsReborn.MOD_ID,"textures/entity/curio/leather_collar.png");
 
     public static Map<String, String> skins = new HashMap<>();

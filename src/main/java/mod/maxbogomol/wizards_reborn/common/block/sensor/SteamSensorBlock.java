@@ -13,7 +13,6 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class SteamSensorBlock extends SensorBaseBlock {
-
     public SteamSensorBlock(Properties properties) {
         super(properties);
     }

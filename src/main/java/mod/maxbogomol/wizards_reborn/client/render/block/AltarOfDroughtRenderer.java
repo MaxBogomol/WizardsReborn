@@ -17,7 +17,6 @@ import net.minecraft.world.phys.Vec3;
 import java.util.Random;
 
 public class AltarOfDroughtRenderer implements BlockEntityRenderer<AltarOfDroughtBlockEntity> {
-
     @Override
     public void render(AltarOfDroughtBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         Random random = new Random();

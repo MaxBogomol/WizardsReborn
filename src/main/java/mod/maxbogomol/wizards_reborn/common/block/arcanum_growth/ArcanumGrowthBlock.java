@@ -47,7 +47,6 @@ import javax.annotation.Nullable;
 import java.util.stream.Stream;
 
 public class ArcanumGrowthBlock extends Block implements EntityBlock, SimpleWaterloggedBlock {
-
     public static final IntegerProperty AGE =  IntegerProperty.create("age", 0, 4);
 
     private static final VoxelShape SHAPE_1 = Block.box(6, 0, 6, 9, 3, 9);

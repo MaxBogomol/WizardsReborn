@@ -60,9 +60,7 @@ public abstract class Page {
     }
 
     @OnlyIn(Dist.CLIENT)
-    public void tick(ArcanemiconScreen book) {
-
-    }
+    public void tick(ArcanemiconScreen book) {}
 
     @OnlyIn(Dist.CLIENT)
     public void fullRender(ArcanemiconScreen book, GuiGraphics gui, int x, int y, int mouseX, int mouseY) {

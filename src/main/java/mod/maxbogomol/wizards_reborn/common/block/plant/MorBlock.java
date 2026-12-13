@@ -17,7 +17,6 @@ import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
 import java.util.Optional;
 
 public class MorBlock extends MushroomBlock {
-
     public MorBlock(Properties properties) {
         super(properties, WizardsRebornFeatures.TALL_MOR);
     }

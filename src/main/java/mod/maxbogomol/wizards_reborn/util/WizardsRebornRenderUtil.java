@@ -16,7 +16,6 @@ import org.joml.Vector3f;
 import java.awt.*;
 
 public class WizardsRebornRenderUtil {
-
     public static Color colorConnectFrom = new Color(165, 223, 108);
     public static Color colorConnectTo = new Color(118, 184, 214);
     public static Color colorArea = new Color(191, 201, 104);

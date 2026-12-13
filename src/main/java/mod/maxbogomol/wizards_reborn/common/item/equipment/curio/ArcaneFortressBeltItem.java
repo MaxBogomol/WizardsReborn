@@ -18,7 +18,6 @@ import javax.annotation.Nonnull;
 import java.util.UUID;
 
 public class ArcaneFortressBeltItem extends BaseCurioItem {
-
     private static final ResourceLocation BELT_TEXTURE = new ResourceLocation(WizardsReborn.MOD_ID,"textures/entity/curio/arcane_fortress_belt.png");
 
     public ArcaneFortressBeltItem(Properties properties) {

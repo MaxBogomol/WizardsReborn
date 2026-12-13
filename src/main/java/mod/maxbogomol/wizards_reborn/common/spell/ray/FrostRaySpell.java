@@ -28,7 +28,6 @@ import net.minecraftforge.event.level.BlockEvent;
 import java.awt.*;
 
 public class FrostRaySpell extends RaySpell {
-
     public FrostRaySpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.WATER);

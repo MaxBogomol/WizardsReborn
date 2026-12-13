@@ -12,7 +12,6 @@ import net.minecraft.world.level.Level;
 import java.util.function.Predicate;
 
 public class EntityLookSpell extends LookSpell {
-
     public EntityLookSpell(String id, int points) {
         super(id, points);
     }

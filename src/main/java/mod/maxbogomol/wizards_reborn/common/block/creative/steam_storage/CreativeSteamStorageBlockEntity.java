@@ -14,7 +14,6 @@ import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class CreativeSteamStorageBlockEntity extends PipeBaseBlockEntity implements TickableBlockEntity, ISteamBlockEntity {
-
     public CreativeSteamStorageBlockEntity(BlockEntityType<?> type, BlockPos pos, BlockState state) {
         super(type, pos, state);
     }
@@ -62,19 +61,13 @@ public class CreativeSteamStorageBlockEntity extends PipeBaseBlockEntity impleme
     }
 
     @Override
-    public void setSteam(int steam) {
-
-    }
+    public void setSteam(int steam) {}
 
     @Override
-    public void addSteam(int steam) {
-
-    }
+    public void addSteam(int steam) {}
 
     @Override
-    public void removeSteam(int steam) {
-
-    }
+    public void removeSteam(int steam) {}
 
     @Override
     public boolean canSteamTransfer(Direction side) {

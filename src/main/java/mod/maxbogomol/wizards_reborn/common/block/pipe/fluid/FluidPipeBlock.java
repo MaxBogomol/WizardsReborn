@@ -19,7 +19,6 @@ import net.minecraftforge.fluids.capability.IFluidHandler;
 import org.jetbrains.annotations.NotNull;
 
 public class FluidPipeBlock extends PipeBaseBlock {
-
     public FluidPipeBlock(Properties properties) {
         super(properties);
     }

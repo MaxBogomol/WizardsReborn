@@ -50,7 +50,6 @@ import java.util.List;
 import java.util.stream.Stream;
 
 public class WissenCellBlock extends HorizontalDirectionalBlock implements EntityBlock, SimpleWaterloggedBlock  {
-
     private static final VoxelShape SHAPE = Stream.of(
             Block.box(3, 0, 3, 13, 6, 13),
             Block.box(4, 6, 4, 12, 11, 12)

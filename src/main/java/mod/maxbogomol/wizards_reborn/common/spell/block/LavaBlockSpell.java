@@ -10,7 +10,6 @@ import net.minecraft.world.level.block.Blocks;
 import java.awt.*;
 
 public class LavaBlockSpell extends BlockPlaceSpell {
-
     public LavaBlockSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.FIRE);

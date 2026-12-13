@@ -18,7 +18,6 @@ import javax.annotation.Nonnull;
 import java.util.UUID;
 
 public class LeatherBeltItem extends BaseCurioItem {
-
     private static final ResourceLocation BELT_TEXTURE = new ResourceLocation(WizardsReborn.MOD_ID,"textures/entity/curio/leather_belt.png");
 
     public LeatherBeltItem(Properties properties) {

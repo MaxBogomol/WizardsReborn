@@ -9,7 +9,6 @@ import net.minecraft.world.item.Tier;
 import java.util.function.Supplier;
 
 public class InnocentWoodShovelItem extends ArcaneWoodShovelItem {
-
     public InnocentWoodShovelItem(Tier tier, float attackDamageModifier, float attackSpeedModifier, Properties properties, Supplier<Item> repairItem) {
         super(tier, attackDamageModifier, attackSpeedModifier, properties, repairItem);
     }

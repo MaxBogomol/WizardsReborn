@@ -38,7 +38,6 @@ import net.minecraftforge.network.NetworkHooks;
 import javax.annotation.Nullable;
 
 public class ArcaneHopperBlock extends HopperBlock implements SimpleWaterloggedBlock {
-
     private static final VoxelShape INSIDE = Block.box(2.0D, 13.0D, 2.0D, 14.0D, 16.0D, 14.0D);
 
     private static final VoxelShape TOP = Block.box(0.0D, 12.0D, 0.0D, 16.0D, 16.0D, 16.0D);

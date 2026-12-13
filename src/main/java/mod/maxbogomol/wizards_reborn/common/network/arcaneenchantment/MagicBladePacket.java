@@ -20,7 +20,6 @@ import net.minecraftforge.network.simple.SimpleChannel;
 import java.util.function.Supplier;
 
 public class MagicBladePacket extends PositionClientPacket {
-
     public MagicBladePacket(double x, double y, double z) {
         super(x, y, z);
     }

@@ -17,7 +17,6 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import java.util.List;
 
 public class BaseWissenCurioItem extends BaseCurioItem implements IWissenItem {
-
     public BaseWissenCurioItem(Properties properties) {
         super(properties);
     }

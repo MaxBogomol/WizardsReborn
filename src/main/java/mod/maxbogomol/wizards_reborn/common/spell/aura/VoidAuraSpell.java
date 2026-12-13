@@ -19,7 +19,6 @@ import java.awt.*;
 import java.util.List;
 
 public class VoidAuraSpell extends AuraSpell {
-
     public VoidAuraSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.VOID);

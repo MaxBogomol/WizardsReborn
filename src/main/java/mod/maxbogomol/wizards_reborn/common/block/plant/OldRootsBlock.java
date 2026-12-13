@@ -25,7 +25,6 @@ import java.util.ArrayList;
 import java.util.Random;
 
 public class OldRootsBlock extends CropBlock {
-
     public static final IntegerProperty AGE = BlockStateProperties.AGE_1;
     private static final VoxelShape SHAPE = Block.box(5.0D, 0.0D, 5.0D, 11.0D, 10.0D, 11.0D);
 

@@ -37,7 +37,6 @@ import java.util.ArrayList;
 import java.util.Random;
 
 public abstract class FluidPipeBaseBlockEntity extends PipeBaseBlockEntity implements IFluidPipePriority, TickableBlockEntity, IFluidBlockEntity {
-
     public static final int PRIORITY_BLOCK = 0;
     public static final int PRIORITY_PIPE = PRIORITY_BLOCK;
     public static final int MAX_PUSH = 150;

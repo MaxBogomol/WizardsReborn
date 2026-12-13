@@ -7,7 +7,6 @@ import net.minecraft.world.level.Level;
 import top.theillusivec4.curios.api.SlotContext;
 
 public class CreativeWissenKeychainItem extends WissenKeychainItem {
-
     public CreativeWissenKeychainItem(Properties properties) {
         super(properties);
     }

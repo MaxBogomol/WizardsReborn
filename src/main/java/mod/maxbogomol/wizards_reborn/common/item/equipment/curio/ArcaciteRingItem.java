@@ -19,7 +19,6 @@ import javax.annotation.Nonnull;
 import java.util.UUID;
 
 public class ArcaciteRingItem extends BaseWissenCurioItem {
-
     public ArcaciteRingItem(Properties properties) {
         super(properties);
     }

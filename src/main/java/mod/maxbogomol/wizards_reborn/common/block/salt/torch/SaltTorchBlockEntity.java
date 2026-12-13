@@ -30,7 +30,6 @@ import javax.annotation.Nullable;
 import java.awt.*;
 
 public class SaltTorchBlockEntity extends ExposedBlockSimpleInventory implements TickableBlockEntity {
-
     public static Color colorFirst = new Color(255, 170, 65);
     public static Color colorSecond = new Color(231, 71, 101);
 

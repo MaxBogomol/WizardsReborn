@@ -16,7 +16,7 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class MonogramIndexPage extends Page {
     public static final ResourceLocation BACKGROUND = new ResourceLocation(WizardsReborn.MOD_ID, "textures/gui/arcanemicon/monogram_index_page.png");
-    MonogramIndexEntry[] entries;
+    public MonogramIndexEntry[] entries;
 
     public MonogramIndexPage(MonogramIndexEntry... pages) {
         super(BACKGROUND);

@@ -11,7 +11,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(AnimalMakeLove.class)
 public class AnimalMakeLoveMixin {
-
     @Inject(at = @At("RETURN"), method = "<init>")
     private void wizards_reborn$AnimalMakeLove(EntityType partnerType, float speedModifier, CallbackInfo ci) {
         if (SniffaloEntity.isSnifferBrain) {

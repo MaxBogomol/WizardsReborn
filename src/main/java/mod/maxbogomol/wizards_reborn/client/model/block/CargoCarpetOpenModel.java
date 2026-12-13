@@ -6,7 +6,6 @@ import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 
 public class CargoCarpetOpenModel extends CustomBlockModel {
-
     public CargoCarpetOpenModel(ModelPart root) {
         super(root);
     }

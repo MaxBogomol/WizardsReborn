@@ -153,17 +153,11 @@ public class CrystalRitual {
         return false;
     }
 
-    public void start(CrystalBlockEntity crystal) {
+    public void start(CrystalBlockEntity crystal) {}
 
-    }
+    public void tick(CrystalBlockEntity crystal) {}
 
-    public void tick(CrystalBlockEntity crystal) {
-
-    }
-
-    public void end(CrystalBlockEntity crystal) {
-
-    }
+    public void end(CrystalBlockEntity crystal) {}
 
     public ItemStack getCrystalItem(CrystalBlockEntity crystal) {
         return crystal.getCrystalItem();
@@ -317,9 +311,7 @@ public class CrystalRitual {
     }
 
     @OnlyIn(Dist.CLIENT)
-    public void render(CrystalBlockEntity crystal, float partialTicks, PoseStack ms, MultiBufferSource buffers, int light, int overlay) {
-
-    }
+    public void render(CrystalBlockEntity crystal, float partialTicks, PoseStack ms, MultiBufferSource buffers, int light, int overlay) {}
 
     public static Container getItemHandler(CrystalBlockEntity crystal) {
         if (crystal.getLevel().getBlockEntity(crystal.getBlockPos().below()) instanceof RunicPedestalBlockEntity pedestal) {

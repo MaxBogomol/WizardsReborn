@@ -20,7 +20,6 @@ import net.minecraftforge.network.simple.SimpleChannel;
 import java.util.function.Supplier;
 
 public class AltarOfDroughtSendPacket extends PositionClientPacket {
-
     public AltarOfDroughtSendPacket(double x, double y, double z) {
         super(x, y, z);
     }

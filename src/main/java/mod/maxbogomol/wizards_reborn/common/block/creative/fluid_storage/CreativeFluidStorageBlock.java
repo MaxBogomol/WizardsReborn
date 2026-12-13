@@ -49,7 +49,6 @@ import javax.annotation.Nonnull;
 import javax.annotation.Nullable;
 
 public class CreativeFluidStorageBlock extends Block implements EntityBlock, SimpleWaterloggedBlock, IPipeConnection {
-
     public static final VoxelShape SHAPE = Block.box(3,3,3,13,13,13);
     public static final VoxelShape[] SHAPES = new VoxelShape[729];
 

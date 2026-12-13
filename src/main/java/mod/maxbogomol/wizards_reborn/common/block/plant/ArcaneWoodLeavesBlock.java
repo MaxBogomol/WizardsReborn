@@ -17,7 +17,6 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import javax.annotation.Nonnull;
 
 public class ArcaneWoodLeavesBlock extends LeavesBlock {
-
     public ArcaneWoodLeavesBlock(Properties properties) {
         super(properties);
     }

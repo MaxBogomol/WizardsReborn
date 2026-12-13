@@ -33,7 +33,6 @@ import net.minecraftforge.fluids.capability.IFluidHandler;
 import javax.annotation.Nullable;
 
 public class FluidSensorBlock extends SensorBaseBlock {
-
     public FluidSensorBlock(Properties properties) {
         super(properties);
     }

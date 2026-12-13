@@ -17,9 +17,7 @@ import net.minecraft.world.phys.AABB;
 import java.awt.*;
 import java.util.List;
 
-
 public class ToxicRainSpell extends CloudSpell {
-
     public ToxicRainSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.EARTH);

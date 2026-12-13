@@ -18,7 +18,6 @@ import net.minecraft.world.phys.Vec3;
 import java.util.Random;
 
 public class TotemOfExperienceAbsorptionRenderer implements BlockEntityRenderer<TotemOfExperienceAbsorptionBlockEntity> {
-
     @Override
     public void render(TotemOfExperienceAbsorptionBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         Random random = new Random();

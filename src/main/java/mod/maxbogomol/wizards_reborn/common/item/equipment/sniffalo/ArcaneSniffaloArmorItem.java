@@ -10,7 +10,6 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class ArcaneSniffaloArmorItem extends SniffaloArmorItem {
-
     public static final ResourceLocation SNIFFALO_ARMOR_TEXTURE = new ResourceLocation(WizardsReborn.MOD_ID, "textures/entity/sniffalo/armor/arcane_armor.png");
 
     public ArcaneSniffaloArmorItem(Properties properties) {

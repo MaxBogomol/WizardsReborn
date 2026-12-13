@@ -16,7 +16,7 @@ public abstract class GameRendererMixin {
 
     @Inject(at = @At(value = "INVOKE", target = "Lnet/minecraft/util/profiling/ProfilerFiller;popPush(Ljava/lang/String;)V", ordinal = 0), method = "render")
     public void wizards_reborn$renderScreenOverlay(float partialTicks, long nanoTime, boolean renderLevel, CallbackInfo ci) {
-        //RainFogRenderHandler.renderOverlay(wizards_reborn$guiGraphics);
+        //RainFogOverlayHandler.renderOverlay(wizards_reborn$guiGraphics);
     }
 
     @ModifyVariable(method = "render", at = @At("STORE"), ordinal = 0)

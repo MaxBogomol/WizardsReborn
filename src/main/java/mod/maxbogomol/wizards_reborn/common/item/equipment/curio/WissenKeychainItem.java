@@ -14,7 +14,6 @@ import javax.annotation.Nonnull;
 import java.util.List;
 
 public class WissenKeychainItem extends BaseWissenCurioItem {
-
     public WissenKeychainItem(Properties properties) {
         super(properties);
     }

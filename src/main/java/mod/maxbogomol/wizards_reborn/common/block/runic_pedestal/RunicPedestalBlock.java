@@ -39,7 +39,6 @@ import javax.annotation.Nullable;
 import java.util.stream.Stream;
 
 public class RunicPedestalBlock extends Block implements EntityBlock, SimpleWaterloggedBlock  {
-
     private static final VoxelShape SHAPE = Stream.of(
             Block.box(2, 0, 2, 14, 3, 14),
             Block.box(4, 3, 4, 12, 10, 12),

@@ -22,7 +22,6 @@ import java.awt.*;
 import java.util.function.Supplier;
 
 public class NetherSaltOreBreakPacket extends PositionClientPacket {
-
     public NetherSaltOreBreakPacket(double x, double y, double z) {
         super(x, y, z);
     }

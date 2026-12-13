@@ -49,7 +49,6 @@ import java.util.List;
 import java.util.Optional;
 
 public class SmokingPipeItem extends Item implements ICustomAnimationItem {
-
     public static SmokingPipeItemAnimation animation = new SmokingPipeItemAnimation();
 
     public SmokingPipeItem(Properties properties) {

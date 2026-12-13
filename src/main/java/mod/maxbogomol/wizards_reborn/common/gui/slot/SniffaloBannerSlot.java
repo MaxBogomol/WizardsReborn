@@ -7,7 +7,6 @@ import net.minecraftforge.items.IItemHandler;
 import net.minecraftforge.items.SlotItemHandler;
 
 public class SniffaloBannerSlot extends SlotItemHandler {
-
     public final SniffaloEntity sniffalo;
 
     public SniffaloBannerSlot(SniffaloEntity sniffalo, IItemHandler itemHandler, int slot, int xPosition, int yPosition) {

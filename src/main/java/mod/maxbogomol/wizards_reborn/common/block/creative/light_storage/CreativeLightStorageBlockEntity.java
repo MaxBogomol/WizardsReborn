@@ -7,7 +7,6 @@ import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class CreativeLightStorageBlockEntity extends LightCasingBlockEntity {
-
     public CreativeLightStorageBlockEntity(BlockEntityType<?> type, BlockPos pos, BlockState blockState) {
         super(type, pos, blockState);
     }
@@ -37,17 +36,11 @@ public class CreativeLightStorageBlockEntity extends LightCasingBlockEntity {
     }
 
     @Override
-    public void setLight(int light) {
-
-    }
+    public void setLight(int light) {}
 
     @Override
-    public void addLight(int light) {
-
-    }
+    public void addLight(int light) {}
 
     @Override
-    public void removeLight(int light) {
-
-    }
+    public void removeLight(int light) {}
 }

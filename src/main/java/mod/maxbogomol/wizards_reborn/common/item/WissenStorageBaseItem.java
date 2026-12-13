@@ -24,7 +24,6 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import java.util.List;
 
 public class WissenStorageBaseItem extends BlockItem implements IWissenItem, ICustomBlockEntityDataItem {
-
     public WissenStorageBaseItem(Block block, Properties properties) {
         super(block, properties);
     }

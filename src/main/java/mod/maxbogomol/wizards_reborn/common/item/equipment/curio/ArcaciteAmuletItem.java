@@ -22,7 +22,6 @@ import javax.annotation.Nonnull;
 import java.util.UUID;
 
 public class ArcaciteAmuletItem extends BaseWissenCurioItem {
-
     private static final ResourceLocation AMULET_TEXTURE = new ResourceLocation(WizardsReborn.MOD_ID,"textures/entity/curio/arcacite_amulet.png");
 
     public ArcaciteAmuletItem(Properties properties) {

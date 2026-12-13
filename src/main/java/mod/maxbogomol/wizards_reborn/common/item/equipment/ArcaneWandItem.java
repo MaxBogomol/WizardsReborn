@@ -65,7 +65,6 @@ import java.util.List;
 import java.util.stream.Stream;
 
 public class ArcaneWandItem extends Item implements IWissenItem, ICustomAnimationItem, IGuiParticleItem {
-
     public ArcaneWandItem(Properties properties) {
         super(properties);
     }

@@ -28,7 +28,6 @@ import net.minecraftforge.common.extensions.IForgeBlockEntity;
 import java.awt.*;
 
 public class EngravedWisestoneBlockEntity extends BlockEntityBase implements TickableBlockEntity, IWissenWandFunctionalBlockEntity {
-
     public boolean glow = false;
     public int cooldown = 0;
 

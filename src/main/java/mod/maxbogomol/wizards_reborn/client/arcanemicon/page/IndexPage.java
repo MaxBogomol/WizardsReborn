@@ -22,7 +22,7 @@ import java.util.Optional;
 
 public class IndexPage extends Page {
     public static final ResourceLocation BACKGROUND = new ResourceLocation(WizardsReborn.MOD_ID, "textures/gui/arcanemicon/index_page.png");
-    IndexEntry[] entries;
+    public IndexEntry[] entries;
 
     public IndexPage(IndexEntry... pages) {
         super(BACKGROUND);

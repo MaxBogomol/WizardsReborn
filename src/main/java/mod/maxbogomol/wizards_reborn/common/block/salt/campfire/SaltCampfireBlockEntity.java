@@ -44,7 +44,6 @@ import java.awt.*;
 import java.util.Optional;
 
 public class SaltCampfireBlockEntity extends ExposedBlockSimpleInventory implements TickableBlockEntity {
-
     public static Color colorFirst = new Color(255, 170, 65);
     public static Color colorSecond = new Color(231, 71, 101);
 

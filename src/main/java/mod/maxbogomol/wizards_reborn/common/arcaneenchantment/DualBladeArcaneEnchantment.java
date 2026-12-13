@@ -28,7 +28,6 @@ import java.util.List;
 import java.util.Random;
 
 public class DualBladeArcaneEnchantment extends ArcaneEnchantment {
-
     private static final Random random = new Random();
 
     public DualBladeArcaneEnchantment(String id, int maxLevel) {

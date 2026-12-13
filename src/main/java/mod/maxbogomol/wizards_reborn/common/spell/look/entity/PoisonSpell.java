@@ -19,7 +19,6 @@ import net.minecraft.world.phys.Vec3;
 import java.awt.*;
 
 public class PoisonSpell extends EntityLookSpell {
-
     public PoisonSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.EARTH);

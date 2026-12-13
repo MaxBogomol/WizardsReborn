@@ -14,7 +14,6 @@ import javax.annotation.Nonnull;
 import java.util.List;
 
 public class WissenRingItem extends BaseWissenCurioItem {
-
     public WissenRingItem(Properties properties) {
         super(properties);
     }

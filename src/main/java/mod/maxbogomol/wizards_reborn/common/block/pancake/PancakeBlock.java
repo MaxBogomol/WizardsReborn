@@ -42,7 +42,6 @@ import java.util.List;
 import java.util.Map;
 
 public class PancakeBlock extends HorizontalDirectionalBlock implements EntityBlock, SimpleWaterloggedBlock {
-
     private static final VoxelShape SHAPE_1 = Block.box(1, 0, 1, 15, 2, 15);
     private static final VoxelShape SHAPE_2 = Block.box(1, 0, 1, 15, 4, 15);
     private static final VoxelShape SHAPE_3 = Block.box(1, 0, 1, 15, 6, 15);

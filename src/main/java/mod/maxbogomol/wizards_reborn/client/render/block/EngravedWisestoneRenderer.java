@@ -21,7 +21,6 @@ import java.awt.*;
 import java.util.Random;
 
 public class EngravedWisestoneRenderer implements BlockEntityRenderer<EngravedWisestoneBlockEntity> {
-
     @Override
     public void render(EngravedWisestoneBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         float ticks = ClientTickHandler.ticksInGame + Minecraft.getInstance().getPartialTick() * 0.1f;

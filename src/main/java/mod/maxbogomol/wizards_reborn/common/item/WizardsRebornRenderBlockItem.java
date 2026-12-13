@@ -11,7 +11,6 @@ import net.minecraftforge.client.extensions.common.IClientItemExtensions;
 import java.util.function.Consumer;
 
 public class WizardsRebornRenderBlockItem extends BlockItem {
-
     public WizardsRebornRenderBlockItem(Block block, Properties properties) {
         super(block, properties);
     }

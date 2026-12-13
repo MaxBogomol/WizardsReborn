@@ -9,7 +9,6 @@ import net.minecraft.world.item.Tier;
 import java.util.function.Supplier;
 
 public class InnocentWoodScytheItem extends ArcaneWoodScytheItem {
-
     public InnocentWoodScytheItem(Tier tier, int attackDamageModifier, float attackSpeedModifier, Properties properties, float distance, int radius, Supplier<Item> repairItem) {
         super(tier, attackDamageModifier, attackSpeedModifier, properties, distance, radius, repairItem);
     }

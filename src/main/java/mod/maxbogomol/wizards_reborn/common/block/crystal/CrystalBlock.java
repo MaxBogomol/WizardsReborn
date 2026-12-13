@@ -54,7 +54,6 @@ import java.util.List;
 import java.util.stream.Stream;
 
 public class CrystalBlock extends Block implements EntityBlock, SimpleWaterloggedBlock {
-
     public PolishingType polishing;
     public CrystalType type;
 

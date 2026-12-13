@@ -19,7 +19,6 @@ import net.minecraftforge.network.simple.SimpleChannel;
 import java.util.function.Supplier;
 
 public class ArcanePedestalsBurstPacket extends ClientNBTPacket {
-    
     public ArcanePedestalsBurstPacket(CompoundTag nbt) {
         super(nbt);
     }

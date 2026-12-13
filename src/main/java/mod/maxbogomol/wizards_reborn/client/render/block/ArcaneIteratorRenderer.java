@@ -20,7 +20,6 @@ import net.minecraft.world.phys.Vec3;
 import java.util.Random;
 
 public class ArcaneIteratorRenderer implements BlockEntityRenderer<ArcaneIteratorBlockEntity> {
-
     @Override
     public void render(ArcaneIteratorBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         Random random = new Random();

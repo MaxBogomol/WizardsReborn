@@ -17,7 +17,6 @@ import net.minecraft.world.phys.Vec3;
 import java.awt.*;
 
 public class FireLightType extends LightType {
-
     public FireLightType(String id) {
         super(id);
     }

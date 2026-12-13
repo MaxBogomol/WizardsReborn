@@ -36,7 +36,6 @@ import javax.annotation.Nonnull;
 import javax.annotation.Nullable;
 
 public class PlacedItemsBlock extends Block implements EntityBlock, SimpleWaterloggedBlock {
-
     public static final IntegerProperty ROTATION = BlockStateProperties.ROTATION_16;
 
     private static final VoxelShape SHAPE = Block.box(3, 0, 3, 13, 8, 13);

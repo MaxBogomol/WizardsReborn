@@ -17,7 +17,6 @@ import java.awt.*;
 import java.util.List;
 
 public class RainBannerPatternItem extends BannerPatternItem {
-
     public enum Types {
         VIOLENCE,
         REPRODUCTION,
@@ -49,40 +48,24 @@ public class RainBannerPatternItem extends BannerPatternItem {
     }
 
     public static Color getColor(Types type) {
-        switch (type) {
-            case VIOLENCE:
-                return new Color(220, 71, 71);
-            case REPRODUCTION:
-                return new Color(234, 113, 209);
-            case COOPERATION:
-                return new Color(70, 63, 182);
-            case HUNGER:
-                return new Color(86, 57, 63);
-            case SURVIVAL:
-                return new Color(93, 217, 65, 103);
-            case ASCENSION:
-                return new Color(255, 235, 114);
-        }
-
-        return Color.WHITE;
+        return switch (type) {
+            case VIOLENCE -> new Color(220, 71, 71);
+            case REPRODUCTION -> new Color(234, 113, 209);
+            case COOPERATION -> new Color(70, 63, 182);
+            case HUNGER -> new Color(86, 57, 63);
+            case SURVIVAL -> new Color(93, 217, 65, 103);
+            case ASCENSION -> new Color(255, 235, 114);
+        };
     }
 
     public static Component getLore(Types type) {
-        switch (type) {
-            case VIOLENCE:
-                return Component.translatable("lore.wizards_reborn.violence_banner_pattern");
-            case REPRODUCTION:
-                return Component.translatable("lore.wizards_reborn.reproduction_banner_pattern");
-            case COOPERATION:
-                return Component.translatable("lore.wizards_reborn.cooperation_banner_pattern");
-            case HUNGER:
-                return Component.translatable("lore.wizards_reborn.hunger_banner_pattern");
-            case SURVIVAL:
-                return Component.translatable("lore.wizards_reborn.survival_banner_pattern");
-            case ASCENSION:
-                return Component.translatable("lore.wizards_reborn.ascension_banner_pattern");
-        }
-
-        return Component.empty();
+        return switch (type) {
+            case VIOLENCE -> Component.translatable("lore.wizards_reborn.violence_banner_pattern");
+            case REPRODUCTION -> Component.translatable("lore.wizards_reborn.reproduction_banner_pattern");
+            case COOPERATION -> Component.translatable("lore.wizards_reborn.cooperation_banner_pattern");
+            case HUNGER -> Component.translatable("lore.wizards_reborn.hunger_banner_pattern");
+            case SURVIVAL -> Component.translatable("lore.wizards_reborn.survival_banner_pattern");
+            case ASCENSION -> Component.translatable("lore.wizards_reborn.ascension_banner_pattern");
+        };
     }
 }

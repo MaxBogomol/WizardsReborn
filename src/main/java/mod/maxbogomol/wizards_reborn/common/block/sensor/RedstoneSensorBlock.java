@@ -19,7 +19,6 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class RedstoneSensorBlock extends SensorBaseBlock {
-
     public RedstoneSensorBlock(Properties properties) {
         super(properties);
     }

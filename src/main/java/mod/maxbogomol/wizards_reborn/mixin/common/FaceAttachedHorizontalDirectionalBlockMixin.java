@@ -18,7 +18,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(FaceAttachedHorizontalDirectionalBlock.class)
 public abstract class FaceAttachedHorizontalDirectionalBlockMixin {
-
     @Inject(at = @At("RETURN"), method = "canSurvive", cancellable = true)
     private void wizards_reborn$canSurvive(BlockState state, LevelReader level, BlockPos pos, CallbackInfoReturnable<Boolean> cir) {
         if (state.is(WizardsRebornBlockTags.EXTRACTOR_LEVER_CONNECTION)) {

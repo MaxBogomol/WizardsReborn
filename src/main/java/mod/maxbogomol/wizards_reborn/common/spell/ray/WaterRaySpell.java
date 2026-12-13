@@ -25,7 +25,6 @@ import net.minecraftforge.event.level.BlockEvent;
 import java.awt.*;
 
 public class WaterRaySpell extends RaySpell {
-
     public WaterRaySpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.WATER);

@@ -11,7 +11,6 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.phys.Vec3;
 
 public class SpellRenderer<T extends SpellEntity> extends EntityRenderer<T> {
-
     public SpellRenderer(EntityRendererProvider.Context context) {
         super(context);
     }

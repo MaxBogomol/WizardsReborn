@@ -12,7 +12,6 @@ import net.minecraft.network.chat.Component;
 import java.awt.*;
 
 public class ImplosionSkin extends ItemSkin {
-
     public ImplosionSkin(String id, Color color) {
         super(id, color);
     }

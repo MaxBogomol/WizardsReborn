@@ -10,7 +10,6 @@ import net.minecraft.nbt.CompoundTag;
 import java.awt.*;
 
 public class CrystalGrowthAccelerationLightType extends LightType {
-
     public CrystalGrowthAccelerationLightType(String id) {
         super(id);
     }

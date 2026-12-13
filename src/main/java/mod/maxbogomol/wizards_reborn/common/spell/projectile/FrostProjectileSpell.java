@@ -15,7 +15,6 @@ import net.minecraft.world.level.Level;
 import java.awt.*;
 
 public class FrostProjectileSpell extends ProjectileSpell {
-
     public FrostProjectileSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.WATER);

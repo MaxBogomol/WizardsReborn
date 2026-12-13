@@ -15,7 +15,6 @@ import java.awt.*;
 import java.util.Random;
 
 public class VileniumIngotItem extends Item implements IParticleItem {
-
     private static final Random random = new Random();
 
     public VileniumIngotItem(Properties properties) {

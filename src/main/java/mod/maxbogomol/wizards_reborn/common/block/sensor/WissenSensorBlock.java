@@ -13,7 +13,6 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class WissenSensorBlock extends SensorBaseBlock {
-
     public WissenSensorBlock(Properties properties) {
         super(properties);
     }

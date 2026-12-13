@@ -47,9 +47,7 @@ public class Knowledge {
         return true;
     }
 
-    public void award(Player player) {
-
-    }
+    public void award(Player player) {}
 
     public void add(Player player) {
         KnowledgeUtil.addKnowledge(player, this);

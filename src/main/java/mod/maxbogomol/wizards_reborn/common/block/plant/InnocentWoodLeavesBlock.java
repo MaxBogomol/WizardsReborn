@@ -18,7 +18,6 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import javax.annotation.Nonnull;
 
 public class InnocentWoodLeavesBlock extends LeavesBlock {
-
     public InnocentWoodLeavesBlock(Properties properties) {
         super(properties);
     }

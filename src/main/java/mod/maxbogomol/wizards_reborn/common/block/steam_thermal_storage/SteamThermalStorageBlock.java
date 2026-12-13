@@ -40,7 +40,6 @@ import java.util.List;
 import java.util.stream.Stream;
 
 public class SteamThermalStorageBlock extends RotatedPillarBlock implements EntityBlock, SimpleWaterloggedBlock  {
-
     private static final VoxelShape SHAPE_X_SHELL  = Stream.of(
             Block.box(0, 6, 6, 1, 10, 10),
             Block.box(2, 3, 3, 4, 13, 13),

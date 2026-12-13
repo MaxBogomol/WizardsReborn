@@ -40,7 +40,6 @@ import javax.annotation.Nonnull;
 import javax.annotation.Nullable;
 
 public class CargoCarpetBlock extends HorizontalDirectionalBlock implements EntityBlock, SimpleWaterloggedBlock {
-
     private static final VoxelShape SHAPE_X = Block.box(0, 0, 3, 16, 10, 13);
     private static final VoxelShape SHAPE_Z = Block.box(3, 0, 0, 13, 10, 16);
     private static final VoxelShape SHAPE_OPEN = Block.box(0, 0, 0, 16, 1, 16);

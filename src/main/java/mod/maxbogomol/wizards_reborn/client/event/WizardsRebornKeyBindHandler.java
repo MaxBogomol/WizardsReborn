@@ -36,7 +36,6 @@ import java.util.List;
 
 @OnlyIn(Dist.CLIENT)
 public class WizardsRebornKeyBindHandler {
-
     @SubscribeEvent
     public static void onInput(InputEvent event) {
         if (WizardsRebornKeyMappings.SELECTION_MENU.isDown()) {

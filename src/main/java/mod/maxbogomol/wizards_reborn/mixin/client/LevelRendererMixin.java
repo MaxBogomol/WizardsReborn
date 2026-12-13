@@ -17,7 +17,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(LevelRenderer.class)
 public abstract class LevelRendererMixin {
-
     @Inject(at = @At("HEAD"), method = "renderEntity")
     public <E extends Entity> void wizards_reborn$render(Entity entity, double camX, double camY, double camZ, float partialTick, PoseStack poseStack, MultiBufferSource bufferSource, CallbackInfo ci) {
         if (entity instanceof SpellEntity projectile) {

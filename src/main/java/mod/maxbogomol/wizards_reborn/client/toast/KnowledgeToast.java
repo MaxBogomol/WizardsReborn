@@ -15,7 +15,6 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 
 @OnlyIn(Dist.CLIENT)
 public class KnowledgeToast implements Toast {
-
     public String id;
     public int count = 1;
     public static KnowledgeToast instance;

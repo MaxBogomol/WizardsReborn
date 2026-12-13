@@ -15,7 +15,6 @@ import net.minecraft.world.phys.Vec3;
 import java.awt.*;
 
 public class EarthLightType extends LightType {
-
     public EarthLightType(String id) {
         super(id);
     }

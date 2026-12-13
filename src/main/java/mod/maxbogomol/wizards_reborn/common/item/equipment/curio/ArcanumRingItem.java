@@ -17,7 +17,6 @@ import javax.annotation.Nonnull;
 import java.util.UUID;
 
 public class ArcanumRingItem extends BaseWissenCurioItem {
-
     public ArcanumRingItem(Properties properties) {
         super(properties);
     }

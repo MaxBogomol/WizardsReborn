@@ -18,7 +18,6 @@ import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.Level;
 
 public class PlacedItem extends ItemNameBlockItem implements ICustomBlockEntityDataItem, IPlacedItem {
-
     public PlacedItem(Properties properties) {
         super(WizardsRebornBlocks.PLACED_ITEMS.get(), properties);
     }

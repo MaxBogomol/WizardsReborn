@@ -28,7 +28,6 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class ThrownScytheRenderer<T extends ThrownScytheEntity> extends EntityRenderer<T> {
-
     public ThrownScytheRenderer(EntityRendererProvider.Context context) {
         super(context);
     }

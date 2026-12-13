@@ -30,7 +30,6 @@ import java.util.Random;
 import java.util.function.Consumer;
 
 public class ArcaneLumosBlock extends Block {
-
     private static final VoxelShape SHAPE = Block.box(6, 6, 6, 10, 10, 10);
     private static final Random random = new Random();
 
@@ -192,7 +191,6 @@ public class ArcaneLumosBlock extends Block {
     }
 
     public static class CosmicColor extends LumosColor {
-
         public CosmicColor() {
             this.color = new Color(254, 181, 178);
             this.colorFirstStar = color;

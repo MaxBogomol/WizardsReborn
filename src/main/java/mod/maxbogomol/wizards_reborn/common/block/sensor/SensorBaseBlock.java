@@ -36,7 +36,6 @@ import javax.annotation.Nullable;
 import java.util.List;
 
 public class SensorBaseBlock extends DiodeBlock implements EntityBlock, SimpleWaterloggedBlock {
-
     private static final VoxelShape SHAPE = Block.box(6, 6, 6, 10, 10, 10);
 
     public static final EnumProperty<AttachFace> FACE = BlockStateProperties.ATTACH_FACE;

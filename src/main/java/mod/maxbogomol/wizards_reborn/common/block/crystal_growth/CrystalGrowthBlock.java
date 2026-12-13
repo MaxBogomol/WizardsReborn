@@ -51,12 +51,10 @@ import javax.annotation.Nonnull;
 import javax.annotation.Nullable;
 import java.awt.*;
 import java.util.List;
-import java.util.Random;
 import java.util.stream.Stream;
 
 public class CrystalGrowthBlock extends Block implements EntityBlock, SimpleWaterloggedBlock {
     public CrystalType type;
-    private static final Random random = new Random();
 
     public static final IntegerProperty AGE =  IntegerProperty.create("age", 0, 4);
 

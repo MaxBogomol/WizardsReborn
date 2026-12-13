@@ -10,7 +10,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(AbstractArrow.class)
 public class AbstractArrowMixin {
-
     @Inject(method = "tick", at = @At("RETURN"))
     private void wizards_reborn$createArrow(CallbackInfo ci) {
         AbstractArrow self = (AbstractArrow) ((Object) this);

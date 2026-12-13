@@ -6,7 +6,6 @@ import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 
 public class JamFlaskModel extends CustomBlockModel {
-
     public JamFlaskModel(ModelPart root) {
         super(root);
     }

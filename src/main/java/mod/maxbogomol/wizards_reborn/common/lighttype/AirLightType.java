@@ -15,7 +15,6 @@ import net.minecraft.world.phys.Vec3;
 import java.awt.*;
 
 public class AirLightType extends LightType {
-
     public AirLightType(String id) {
         super(id);
     }

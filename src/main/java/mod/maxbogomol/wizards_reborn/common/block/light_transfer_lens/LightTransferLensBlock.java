@@ -45,7 +45,6 @@ import javax.annotation.Nullable;
 import java.util.stream.Stream;
 
 public class LightTransferLensBlock extends FaceAttachedHorizontalDirectionalBlock implements EntityBlock, SimpleWaterloggedBlock  {
-
     private static final VoxelShape SHAPE_D = Stream.of(
             Block.box(5, 0, 5, 11, 2, 11),
             Block.box(7, 2, 7, 9, 3, 9),

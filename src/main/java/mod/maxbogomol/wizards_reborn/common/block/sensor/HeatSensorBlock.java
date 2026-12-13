@@ -13,7 +13,6 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class HeatSensorBlock extends SensorBaseBlock {
-
     public HeatSensorBlock(Properties properties) {
         super(properties);
     }

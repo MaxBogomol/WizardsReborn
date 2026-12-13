@@ -22,7 +22,6 @@ import net.minecraftforge.network.simple.SimpleChannel;
 import java.util.function.Supplier;
 
 public class BlazingWandBurstPacket extends PositionClientPacket {
-
     public BlazingWandBurstPacket(double x, double y, double z) {
         super(x, y, z);
     }

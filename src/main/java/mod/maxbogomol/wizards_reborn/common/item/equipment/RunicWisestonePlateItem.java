@@ -30,7 +30,6 @@ import java.awt.*;
 import java.util.List;
 
 public class RunicWisestonePlateItem extends Item implements IGuiParticleItem {
-
     public RunicWisestonePlateItem(Properties properties) {
         super(properties);
     }

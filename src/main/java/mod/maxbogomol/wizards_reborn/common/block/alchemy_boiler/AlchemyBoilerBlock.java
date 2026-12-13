@@ -48,7 +48,6 @@ import java.util.stream.Stream;
 import static net.minecraft.world.level.block.state.properties.BlockStateProperties.HORIZONTAL_FACING;
 
 public class AlchemyBoilerBlock extends HorizontalDirectionalBlock implements EntityBlock, SimpleWaterloggedBlock, IPipeConnection {
-
     private static final VoxelShape SHAPE = Stream.of(
             Block.box(5, 0, 5, 11, 3, 11),
             Block.box(2, 3, 2, 14, 12, 14),

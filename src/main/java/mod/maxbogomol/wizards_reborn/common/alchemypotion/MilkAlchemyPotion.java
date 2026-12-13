@@ -10,7 +10,6 @@ import net.minecraft.world.level.material.Fluid;
 import java.awt.*;
 
 public class MilkAlchemyPotion extends FluidAlchemyPotion {
-
     public MilkAlchemyPotion(String id, Fluid fluid, Color color) {
         super(id, fluid, color);
     }

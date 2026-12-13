@@ -7,7 +7,6 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class MusicDiscKnowledge extends ItemKnowledge {
-
     public MusicDiscKnowledge(String id, boolean articles, int points, Item item) {
         super(id, articles, points, item);
     }

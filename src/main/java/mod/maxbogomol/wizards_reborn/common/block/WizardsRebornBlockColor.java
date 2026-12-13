@@ -11,7 +11,6 @@ import net.minecraft.world.level.block.state.BlockState;
 import javax.annotation.Nullable;
 
 public class WizardsRebornBlockColor {
-
     private static final Plants PLANTS_INSTANCE = new Plants();
 
     public static final Block[] PLANTS = {

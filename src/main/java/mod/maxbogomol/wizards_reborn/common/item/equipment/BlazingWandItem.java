@@ -14,7 +14,6 @@ import mod.maxbogomol.fluffy_fur.common.fire.FireItemModifier;
 import mod.maxbogomol.fluffy_fur.common.item.IGuiParticleItem;
 import mod.maxbogomol.fluffy_fur.registry.client.FluffyFurRenderTypes;
 import mod.maxbogomol.fluffy_fur.util.RenderUtil;
-import mod.maxbogomol.wizards_reborn.WizardsReborn;
 import mod.maxbogomol.wizards_reborn.api.wissen.WissenUtil;
 import mod.maxbogomol.wizards_reborn.common.block.salt.campfire.SaltCampfireBlockEntity;
 import mod.maxbogomol.wizards_reborn.common.block.salt.lantern.SaltLanternBlockEntity;
@@ -54,7 +53,6 @@ import java.util.List;
 import java.util.Random;
 
 public class BlazingWandItem extends Item implements IGuiParticleItem {
-
     private static final Random random = new Random();
 
     public BlazingWandItem(Properties properties) {

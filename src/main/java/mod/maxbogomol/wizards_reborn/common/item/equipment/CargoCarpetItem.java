@@ -41,7 +41,6 @@ import java.util.List;
 import java.util.stream.Stream;
 
 public class CargoCarpetItem extends BlockItem implements ICustomBlockEntityDataItem  {
-
     public static CarpetColor WHITE = CarpetColor.create(WizardsReborn.MOD_ID, "white_carpet");
     public static CarpetColor LIGHT_GRAY = CarpetColor.create(WizardsReborn.MOD_ID, "light_gray_carpet");
     public static CarpetColor GRAY = CarpetColor.create(WizardsReborn.MOD_ID, "gray_carpet");

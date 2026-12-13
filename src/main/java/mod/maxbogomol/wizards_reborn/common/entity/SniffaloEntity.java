@@ -457,9 +457,7 @@ public class SniffaloEntity extends Sniffer implements ContainerListener, HasCus
     }
 
     @Override
-    public void onPlayerJump(int jumpPower) {
-
-    }
+    public void onPlayerJump(int jumpPower) {}
 
     @Override
     public boolean canJump() {
@@ -467,14 +465,10 @@ public class SniffaloEntity extends Sniffer implements ContainerListener, HasCus
     }
 
     @Override
-    public void handleStartJump(int jumpPower) {
-
-    }
+    public void handleStartJump(int jumpPower) {}
 
     @Override
-    public void handleStopJump() {
-
-    }
+    public void handleStopJump() {}
 
     @Override
     public boolean isSaddleable() {

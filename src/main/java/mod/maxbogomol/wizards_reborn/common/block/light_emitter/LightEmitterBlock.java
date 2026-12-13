@@ -43,7 +43,6 @@ import javax.annotation.Nullable;
 import java.util.stream.Stream;
 
 public class LightEmitterBlock extends Block implements EntityBlock, SimpleWaterloggedBlock  {
-
     private static final VoxelShape SHAPE = Stream.of(
             Block.box(3, 0, 3, 13, 5, 13),
             Block.box(4, 5, 4, 12, 6, 12),

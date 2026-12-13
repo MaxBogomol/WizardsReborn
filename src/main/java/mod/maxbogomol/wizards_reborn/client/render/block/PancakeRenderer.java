@@ -13,7 +13,6 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
 
 public class PancakeRenderer implements BlockEntityRenderer<PancakeBlockEntity> {
-
     @Override
     public void render(PancakeBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         for (int i = 0; i < 8; i++) {

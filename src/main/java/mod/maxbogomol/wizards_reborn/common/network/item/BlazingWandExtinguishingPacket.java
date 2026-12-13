@@ -22,7 +22,6 @@ import net.minecraftforge.network.simple.SimpleChannel;
 import java.util.function.Supplier;
 
 public class BlazingWandExtinguishingPacket extends PositionClientPacket {
-
     public BlazingWandExtinguishingPacket(double x, double y, double z) {
         super(x, y, z);
     }

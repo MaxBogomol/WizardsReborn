@@ -24,7 +24,6 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class PancakeItem extends ItemNameBlockItem implements ICustomBlockEntityDataItem {
-
     public int nourishmentTick = 0;
     public int nourishmentLevel = 0;
     public int comfortTick = 0;

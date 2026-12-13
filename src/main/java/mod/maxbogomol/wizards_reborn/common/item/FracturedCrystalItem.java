@@ -30,7 +30,6 @@ import java.util.List;
 import java.util.Random;
 
 public class FracturedCrystalItem extends Item implements IParticleItem {
-
     public CrystalType type;
 
     private static final Random random = new Random();

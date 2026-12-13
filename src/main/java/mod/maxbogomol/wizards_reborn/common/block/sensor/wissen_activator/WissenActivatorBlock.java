@@ -12,7 +12,6 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import javax.annotation.Nullable;
 
 public class WissenActivatorBlock extends SensorBaseBlock {
-
     public WissenActivatorBlock(Properties properties) {
         super(properties);
     }

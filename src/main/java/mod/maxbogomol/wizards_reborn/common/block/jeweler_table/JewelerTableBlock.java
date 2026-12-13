@@ -40,7 +40,6 @@ import javax.annotation.Nullable;
 import java.util.stream.Stream;
 
 public class JewelerTableBlock extends HorizontalDirectionalBlock implements EntityBlock, SimpleWaterloggedBlock  {
-
     private static final VoxelShape SHAPE = Stream.of(
             Block.box(5, 0, 5, 11, 2, 11),
             Block.box(6, 2, 6, 10, 8, 10),

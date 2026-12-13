@@ -20,7 +20,6 @@ import java.awt.*;
 import java.util.List;
 
 public class MorSwarmSpell extends FogSpell {
-
     public MorSwarmSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.EARTH);

@@ -22,7 +22,6 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import java.util.function.Supplier;
 
 public class JamItem extends PlacedItem {
-
     public int nourishmentTick = 0;
     public int nourishmentLevel = 0;
     public int comfortTick = 0;

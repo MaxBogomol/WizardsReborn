@@ -19,7 +19,6 @@ import net.minecraftforge.network.simple.SimpleChannel;
 import java.util.function.Supplier;
 
 public class AltarOfDroughtBreakPacket extends PositionClientPacket {
-
     public AltarOfDroughtBreakPacket(double x, double y, double z) {
         super(x, y, z);
     }

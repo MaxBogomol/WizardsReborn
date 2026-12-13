@@ -23,7 +23,6 @@ import org.jetbrains.annotations.NotNull;
 import javax.annotation.Nonnull;
 
 public class SteamPipeBlock extends TinyPipeBaseBlock {
-
     public SteamPipeBlock(Properties properties) {
         super(properties);
     }

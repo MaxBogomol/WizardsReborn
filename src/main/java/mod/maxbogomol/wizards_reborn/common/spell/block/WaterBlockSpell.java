@@ -10,7 +10,6 @@ import net.minecraft.world.level.block.Blocks;
 import java.awt.*;
 
 public class WaterBlockSpell extends BlockPlaceSpell {
-
     public WaterBlockSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.WATER);

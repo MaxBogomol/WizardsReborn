@@ -15,7 +15,7 @@ import org.jetbrains.annotations.NotNull;
 import javax.annotation.Nullable;
 
 public class FluidPipeBlockEntity extends FluidPipeBaseBlockEntity {
-    IFluidHandler[] sideHandlers;
+    public IFluidHandler[] sideHandlers;
 
     @Override
     protected void initFluidTank() {

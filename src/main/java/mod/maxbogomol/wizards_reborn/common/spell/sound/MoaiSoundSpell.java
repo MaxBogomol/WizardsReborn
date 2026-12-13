@@ -6,7 +6,6 @@ import net.minecraft.sounds.SoundEvent;
 import net.minecraft.world.level.Level;
 
 public class MoaiSoundSpell extends SecretSoundSpell {
-
     public MoaiSoundSpell(String id, int points) {
         super(id, points);
     }

@@ -13,7 +13,6 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import java.util.function.Supplier;
 
 public class ArcaneWoodFishingRodItem extends ArcaneFishingRodItem {
-
     private static final ResourceLocation HOOK_TEXTURE = new ResourceLocation(WizardsReborn.MOD_ID,"textures/entity/arcane_wood_fishing_hook.png");
 
     public ArcaneWoodFishingRodItem(Properties properties) {

@@ -16,7 +16,6 @@ import net.minecraft.world.level.Level;
 import java.util.function.Supplier;
 
 public class InnocentWoodTools extends ArcaneWoodTools {
-
     public InnocentWoodTools(Supplier<Item> repairItem) {
         super(repairItem);
     }

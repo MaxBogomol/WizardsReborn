@@ -18,7 +18,6 @@ import net.minecraft.world.phys.Vec3;
 import java.util.Random;
 
 public class ItemSorterRenderer implements BlockEntityRenderer<ItemSorterBlockEntity> {
-    
     @Override
     public void render(ItemSorterBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         Random random = new Random();

@@ -14,7 +14,6 @@ import net.minecraft.world.level.Level;
 import java.util.Random;
 
 public class ArcaciteItem extends Item implements IParticleItem {
-
     private static final Random random = new Random();
 
     public ArcaciteItem(Properties properties) {

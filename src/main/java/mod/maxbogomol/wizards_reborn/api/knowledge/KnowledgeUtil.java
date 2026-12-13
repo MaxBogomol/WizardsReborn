@@ -17,7 +17,6 @@ import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicReference;
 
 public class KnowledgeUtil {
-
     public static boolean isKnowledge(Entity entity, Knowledge knowledge) {
         if (!(entity instanceof Player)) return false;
         AtomicBoolean isKnow = new AtomicBoolean(false);

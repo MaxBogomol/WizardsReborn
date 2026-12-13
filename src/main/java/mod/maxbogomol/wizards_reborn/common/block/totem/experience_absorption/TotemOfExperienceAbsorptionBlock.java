@@ -48,7 +48,6 @@ import javax.annotation.Nullable;
 import java.util.stream.Stream;
 
 public class TotemOfExperienceAbsorptionBlock extends Block implements EntityBlock, SimpleWaterloggedBlock, ITotemBlock {
-
     private static final VoxelShape SHAPE = Stream.of(
             Block.box(4, 0, 4, 12, 4, 12),
             Block.box(6, 4, 6, 10, 6, 10)

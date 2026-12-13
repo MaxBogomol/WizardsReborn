@@ -15,7 +15,6 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class BunchOfThingsItem extends PlacedItem {
-
     public BunchOfThingsItem(Properties properties) {
         super(properties);
     }

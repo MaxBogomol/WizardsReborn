@@ -16,7 +16,6 @@ import java.awt.*;
 import java.util.Random;
 
 public class ArcanumGrowthRenderer implements BlockEntityRenderer<ArcanumGrowthBlockEntity> {
-
     @Override
     public void render(ArcanumGrowthBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         Random random = new Random();

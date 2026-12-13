@@ -7,7 +7,6 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.level.Level;
 
 public class ArcaneSoupItem extends ArcaneFoodItem {
-
     public ArcaneSoupItem(Properties properties) {
         super(properties);
     }

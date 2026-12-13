@@ -24,7 +24,6 @@ import net.minecraftforge.event.level.BlockEvent;
 import java.awt.*;
 
 public class EarthRaySpell extends RaySpell {
-
     public EarthRaySpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.EARTH);

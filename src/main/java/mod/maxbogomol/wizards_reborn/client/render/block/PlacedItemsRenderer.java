@@ -18,7 +18,6 @@ import java.util.Optional;
 import java.util.Random;
 
 public class PlacedItemsRenderer implements BlockEntityRenderer<PlacedItemsBlockEntity> {
-
     @Override
     public void render(PlacedItemsBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         Random random = new Random();

@@ -15,7 +15,6 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
 
 public class UndergroundGrapeVinesBlock extends CaveVinesBlock {
-
     public UndergroundGrapeVinesBlock(Properties properties) {
         super(properties);
     }

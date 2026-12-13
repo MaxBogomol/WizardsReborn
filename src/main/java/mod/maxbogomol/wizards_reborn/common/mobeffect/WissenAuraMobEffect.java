@@ -22,7 +22,6 @@ import net.minecraftforge.event.TickEvent;
 import java.util.List;
 
 public class WissenAuraMobEffect extends MobEffect {
-
     public WissenAuraMobEffect() {
         super(MobEffectCategory.BENEFICIAL, 0x9fc9e7);
         addAttributeModifier(WizardsRebornAttributes.WISSEN_DISCOUNT.get(), "3DB196CE-7DF0-4254-A014-BD7fB6DFC33A", 5, AttributeModifier.Operation.ADDITION);

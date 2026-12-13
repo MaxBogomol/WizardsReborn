@@ -13,7 +13,6 @@ import net.minecraft.world.item.ItemStack;
 import javax.annotation.Nullable;
 
 public class WandItemOverrides extends CustomItemOverrides {
-
     @Override
     public BakedModel resolve(BakedModel originalModel, ItemStack stack, @Nullable ClientLevel level, @Nullable LivingEntity entity, int seed) {
         CompoundTag nbt = stack.getOrCreateTag();

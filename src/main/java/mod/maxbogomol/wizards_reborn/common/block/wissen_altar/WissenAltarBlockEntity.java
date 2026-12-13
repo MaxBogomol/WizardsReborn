@@ -34,7 +34,6 @@ import org.jetbrains.annotations.NotNull;
 import javax.annotation.Nullable;
 
 public class WissenAltarBlockEntity extends ExposedBlockSimpleInventory implements TickableBlockEntity, IWissenBlockEntity, ICooldownBlockEntity {
-
     public int wissenInItem = 0;
     public int wissenIsCraft = 0;
 

@@ -4,7 +4,6 @@ import net.minecraft.client.Minecraft;
 import net.minecraftforge.event.TickEvent;
 
 public class WissenLimitHandler {
-
     public static int wissenCount = 0;
     public static int wissenCountOld = 0;
     public static int wissenCountMax = 0;

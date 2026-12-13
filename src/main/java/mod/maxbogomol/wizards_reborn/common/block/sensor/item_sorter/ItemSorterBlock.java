@@ -23,7 +23,6 @@ import javax.annotation.Nonnull;
 import javax.annotation.Nullable;
 
 public class ItemSorterBlock extends SensorBaseBlock {
-
     public ItemSorterBlock(Properties properties) {
         super(properties);
     }

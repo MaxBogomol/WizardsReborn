@@ -31,7 +31,6 @@ import java.awt.*;
 import java.util.Random;
 
 public class ArcaneLumosItem extends BlockItem implements IParticleItem, IGuiParticleItem {
-
     private static final Random random = new Random();
 
     public ArcaneLumosItem(Block block, Properties properties) {

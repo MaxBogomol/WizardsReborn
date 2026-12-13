@@ -25,7 +25,6 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class FogSpell extends Spell {
-
     public FogSpell(String id, int points) {
         super(id, points);
     }
@@ -83,9 +82,7 @@ public class FogSpell extends Spell {
         return true;
     }
 
-    public void fog(SpellEntity entity) {
-
-    }
+    public void fog(SpellEntity entity) {}
 
     public void fogEffect(SpellEntity entity) {
         Color color = getColor();

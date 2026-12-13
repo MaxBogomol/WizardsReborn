@@ -20,7 +20,6 @@ import java.awt.*;
 import java.util.List;
 
 public class HolyAuraSpell extends AuraSpell {
-
     public HolyAuraSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.EARTH);

@@ -27,7 +27,7 @@ import java.util.Optional;
 
 public class ConfigPage extends Page {
     public static final ResourceLocation BACKGROUND = new ResourceLocation(WizardsReborn.MOD_ID, "textures/gui/arcanemicon/config_page.png");
-    ConfigIndexEntry[] entries;
+    public ConfigIndexEntry[] entries;
 
     public ConfigPage(ConfigIndexEntry... pages) {
         super(BACKGROUND);

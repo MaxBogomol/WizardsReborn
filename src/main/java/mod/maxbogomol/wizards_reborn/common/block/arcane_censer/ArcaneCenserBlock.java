@@ -46,7 +46,6 @@ import java.util.Optional;
 import java.util.stream.Stream;
 
 public class ArcaneCenserBlock extends HorizontalDirectionalBlock implements EntityBlock, SimpleWaterloggedBlock  {
-
     private static final VoxelShape SHAPE_SHELL  = Stream.of(
             Block.box(6, 0, 6, 10, 1, 10),
             Block.box(4, 1, 4, 12, 3, 12),

@@ -15,7 +15,6 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 
 public class ArcanemiconOfferingKnowledge extends Knowledge implements ITickKnowledge {
-
     public ArcanemiconOfferingKnowledge(String id, boolean articles, int points) {
         super(id, articles, points);
     }

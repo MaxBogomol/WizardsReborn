@@ -14,7 +14,6 @@ import net.minecraftforge.network.simple.SimpleChannel;
 import java.util.function.Supplier;
 
 public class ThrownScytheScreenshakePacket extends PositionClientPacket {
-
     public ThrownScytheScreenshakePacket(double x, double y, double z) {
         super(x, y, z);
     }

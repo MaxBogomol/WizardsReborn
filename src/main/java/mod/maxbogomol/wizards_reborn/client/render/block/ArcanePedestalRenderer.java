@@ -14,7 +14,6 @@ import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
 
 public class ArcanePedestalRenderer implements BlockEntityRenderer<ArcanePedestalBlockEntity> {
-
     @Override
     public void render(ArcanePedestalBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         CustomBook book = blockEntity.getBook();

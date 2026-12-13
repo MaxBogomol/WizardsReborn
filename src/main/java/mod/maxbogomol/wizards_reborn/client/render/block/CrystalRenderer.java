@@ -23,7 +23,6 @@ import java.awt.*;
 import java.util.Random;
 
 public class CrystalRenderer implements BlockEntityRenderer<CrystalBlockEntity> {
-
     @Override
     public void render(CrystalBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         Random random = new Random();

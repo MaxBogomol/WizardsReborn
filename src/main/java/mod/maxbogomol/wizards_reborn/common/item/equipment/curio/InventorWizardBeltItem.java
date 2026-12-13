@@ -18,7 +18,6 @@ import javax.annotation.Nonnull;
 import java.util.UUID;
 
 public class InventorWizardBeltItem extends BaseCurioItem {
-
     private static final ResourceLocation BELT_TEXTURE = new ResourceLocation(WizardsReborn.MOD_ID,"textures/entity/curio/inventor_wizard_belt.png");
 
     public InventorWizardBeltItem(Properties properties) {

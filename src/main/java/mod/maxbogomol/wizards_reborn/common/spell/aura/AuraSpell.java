@@ -36,7 +36,6 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class AuraSpell extends Spell {
-
     public AuraSpell(String id, int points) {
         super(id, points);
     }
@@ -184,9 +183,7 @@ public class AuraSpell extends Spell {
         return targets;
     }
 
-    public void auraTick(Level level, SpellEntity entity, List<Entity> targets) {
-
-    }
+    public void auraTick(Level level, SpellEntity entity, List<Entity> targets) {}
 
     @Override
     @OnlyIn(Dist.CLIENT)

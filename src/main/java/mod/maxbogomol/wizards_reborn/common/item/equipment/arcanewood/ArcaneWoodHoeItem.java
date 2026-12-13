@@ -15,7 +15,6 @@ import net.minecraft.world.level.Level;
 import java.util.function.Supplier;
 
 public class ArcaneWoodHoeItem extends ArcaneHoeItem {
-
     public final ArcaneWoodTools tools;
 
     public ArcaneWoodHoeItem(Tier tier, int attackDamageModifier, float attackSpeedModifier, Properties properties, Supplier<Item> repairItem) {

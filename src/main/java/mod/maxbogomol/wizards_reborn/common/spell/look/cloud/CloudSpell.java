@@ -24,7 +24,6 @@ import net.minecraft.world.phys.Vec3;
 import java.awt.*;
 
 public class CloudSpell extends BlockLookSpell {
-
     public CloudSpell(String id, int points) {
         super(id, points);
     }
@@ -151,9 +150,7 @@ public class CloudSpell extends BlockLookSpell {
         return false;
     }
 
-    public void rain(SpellEntity entity) {
-
-    }
+    public void rain(SpellEntity entity) {}
 
     public boolean isValidPos(SpellEntity entity, Vec3 pos) {
         return !RayCast.getHit(entity.level(), pos, new Vec3(pos.x(), entity.getY(), pos.z())).hasBlock();

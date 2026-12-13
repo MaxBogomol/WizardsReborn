@@ -8,11 +8,7 @@ public class PipePriorityMap<K,V> {
     TreeMap<K,ArrayList<V>> map = new TreeMap<>();
 
     public void put(K key, V value){
-        ArrayList<V> list = map.get(key);
-        if(list == null) {
-            list = new ArrayList<>();
-            map.put(key,list);
-        }
+        ArrayList<V> list = map.computeIfAbsent(key, k -> new ArrayList<>());
         list.add(value);
     }
 

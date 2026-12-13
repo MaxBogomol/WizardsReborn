@@ -21,7 +21,6 @@ import java.awt.*;
 import java.util.List;
 
 public class AirAuraSpell extends AuraSpell {
-
     public AirAuraSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.AIR);

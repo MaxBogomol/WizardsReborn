@@ -15,7 +15,6 @@ import net.minecraft.world.level.Level;
 import java.awt.*;
 
 public class AirChargeSpell extends ChargeSpell {
-
     public AirChargeSpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.AIR);

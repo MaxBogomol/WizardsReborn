@@ -14,7 +14,6 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.AABB;
 
 public class ArcanePedestalBlockEntity extends ExposedBlockSimpleInventory implements TickableBlockEntity {
-
     public CustomBookComponent bookComponent = null;
 
     public ArcanePedestalBlockEntity(BlockEntityType<?> type, BlockPos pos, BlockState state) {

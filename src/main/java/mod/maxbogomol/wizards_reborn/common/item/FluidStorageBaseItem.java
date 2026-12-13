@@ -23,7 +23,6 @@ import net.minecraftforge.fluids.FluidStack;
 import java.util.List;
 
 public class FluidStorageBaseItem extends BlockItem implements IFluidItem, ICustomBlockEntityDataItem {
-
     public FluidStorageBaseItem(Block block, Properties properties) {
         super(block, properties);
     }

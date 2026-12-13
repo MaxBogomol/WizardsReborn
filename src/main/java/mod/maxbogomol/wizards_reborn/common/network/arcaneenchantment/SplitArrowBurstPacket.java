@@ -19,7 +19,6 @@ import java.awt.*;
 import java.util.function.Supplier;
 
 public class SplitArrowBurstPacket extends PositionColorClientPacket {
-
     public SplitArrowBurstPacket(double x, double y, double z, float r, float g, float b, float a) {
         super(x, y, z, r, g, b, a);
     }

@@ -43,7 +43,6 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 import java.util.List;
 
 public class WizardsRebornClientEvents {
-
     @SubscribeEvent
     public void loggedPlayer(PlayerEvent.PlayerLoggedInEvent event) {
         ArcanemiconScreen.loggedReset();

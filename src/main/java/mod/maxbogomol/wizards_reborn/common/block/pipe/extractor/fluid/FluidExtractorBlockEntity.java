@@ -18,7 +18,7 @@ import org.jetbrains.annotations.NotNull;
 import javax.annotation.Nullable;
 
 public class FluidExtractorBlockEntity extends FluidPipeBaseBlockEntity {
-    IFluidHandler[] sideHandlers;
+    public IFluidHandler[] sideHandlers;
     boolean active;
     public static final int MAX_DRAIN = 150;
 

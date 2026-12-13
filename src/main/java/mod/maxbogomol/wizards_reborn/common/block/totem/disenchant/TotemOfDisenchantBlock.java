@@ -43,7 +43,6 @@ import javax.annotation.Nullable;
 import java.util.stream.Stream;
 
 public class TotemOfDisenchantBlock extends Block implements EntityBlock, SimpleWaterloggedBlock, ITotemBlock {
-
     private static final VoxelShape SHAPE = Stream.of(
             Block.box(4, 0, 4, 12, 4, 12),
             Block.box(5, 4, 5, 11, 6, 11),

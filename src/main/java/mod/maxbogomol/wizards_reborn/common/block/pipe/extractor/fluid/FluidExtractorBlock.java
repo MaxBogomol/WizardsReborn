@@ -20,7 +20,6 @@ import net.minecraftforge.fluids.capability.IFluidHandler;
 import org.jetbrains.annotations.NotNull;
 
 public class FluidExtractorBlock extends ExtractorBaseBlock {
-    
     public FluidExtractorBlock(Properties properties) {
         super(properties);
     }

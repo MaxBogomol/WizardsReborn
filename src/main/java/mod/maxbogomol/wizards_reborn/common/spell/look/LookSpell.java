@@ -10,7 +10,6 @@ import mod.maxbogomol.wizards_reborn.registry.common.WizardsRebornCrystals;
 import net.minecraft.world.level.Level;
 
 public class LookSpell extends Spell {
-
     public LookSpell(String id, int points) {
         super(id, points);
     }
@@ -66,7 +65,5 @@ public class LookSpell extends Spell {
         return true;
     }
 
-    public void lookSpell(Level level, SpellContext spellContext) {
-
-    }
+    public void lookSpell(Level level, SpellContext spellContext) {}
 }

@@ -34,7 +34,6 @@ import java.awt.*;
 import java.util.ArrayList;
 
 public class LightTransferLensBlockEntity extends ExposedBlockSimpleInventory implements TickableBlockEntity, ILightBlockEntity, IWissenWandControlledBlockEntity {
-
     public int blockToX = 0;
     public int blockToY = 0;
     public int blockToZ = 0;

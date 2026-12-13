@@ -24,7 +24,6 @@ import java.util.List;
 import java.util.Optional;
 
 public class MortarItem extends FuelItem {
-
     public static List<Item> mortarList = new ArrayList<>();
 
     public MortarItem(Properties properties, int fuel) {

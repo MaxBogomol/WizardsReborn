@@ -18,7 +18,6 @@ import java.awt.*;
 import java.util.Random;
 
 public class LightTransferLensRenderer implements BlockEntityRenderer<LightTransferLensBlockEntity> {
-
     @Override
     public void render(LightTransferLensBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         Random random = new Random();

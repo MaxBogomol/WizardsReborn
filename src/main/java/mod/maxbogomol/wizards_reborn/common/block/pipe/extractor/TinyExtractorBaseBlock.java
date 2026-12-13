@@ -26,7 +26,6 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
 public abstract class TinyExtractorBaseBlock extends TinyPipeBaseBlock {
-
     public static final VoxelShape EXTRACTOR_AABB = Block.box(5,5,5,11,11,11);
     public static final VoxelShape[] EXTRACTOR_SHAPES = new VoxelShape[729];
 

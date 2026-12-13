@@ -40,7 +40,6 @@ import javax.annotation.Nonnull;
 import javax.annotation.Nullable;
 
 public class CreativeLightStorageBlock extends Block implements EntityBlock, SimpleWaterloggedBlock  {
-
     public static final VoxelShape SHAPE = Block.box(4,4,4,12,12,12);
 
     public CreativeLightStorageBlock(Properties properties) {

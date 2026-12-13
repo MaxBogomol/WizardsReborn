@@ -19,7 +19,6 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import javax.annotation.Nonnull;
 
 public class ShinyCloverBlock extends BushBlock {
-
     private static final VoxelShape SHAPE = Block.box(3, 0, 3, 13, 3, 13);
 
     public ShinyCloverBlock(Properties properties) {

@@ -11,7 +11,6 @@ import net.minecraft.util.Mth;
 import net.minecraft.world.item.ItemDisplayContext;
 
 public class WissenAltarRenderer implements BlockEntityRenderer<WissenAltarBlockEntity> {
-
     @Override
     public void render(WissenAltarBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         Minecraft minecraft = Minecraft.getInstance();

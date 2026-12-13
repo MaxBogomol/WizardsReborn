@@ -8,7 +8,6 @@ import net.minecraft.world.item.ItemStack;
 import java.awt.*;
 
 public class PropellingArcaneEnchantment extends ArcaneEnchantment {
-
     public PropellingArcaneEnchantment(String id, int maxLevel) {
         super(id, maxLevel);
     }

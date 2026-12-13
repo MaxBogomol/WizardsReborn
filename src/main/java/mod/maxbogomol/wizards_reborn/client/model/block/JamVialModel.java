@@ -6,7 +6,6 @@ import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 
 public class JamVialModel extends CustomBlockModel {
-
     public JamVialModel(ModelPart root) {
         super(root);
     }

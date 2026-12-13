@@ -18,7 +18,6 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 import javax.annotation.Nonnull;
 
 public class PitcherTurnipBlock extends Block implements SimpleWaterloggedBlock {
-
     private static final VoxelShape SHAPE = Block.box(3, 0, 3, 13, 6, 13);
 
     public PitcherTurnipBlock(Properties properties) {

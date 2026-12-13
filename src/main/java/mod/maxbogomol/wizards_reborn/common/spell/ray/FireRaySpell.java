@@ -26,7 +26,6 @@ import net.minecraftforge.event.level.BlockEvent;
 import java.awt.*;
 
 public class FireRaySpell extends RaySpell {
-
     public FireRaySpell(String id, int points) {
         super(id, points);
         addCrystalType(WizardsRebornCrystals.FIRE);

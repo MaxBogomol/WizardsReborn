@@ -22,7 +22,6 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import java.util.List;
 
 public class SteamStorageBaseItem extends BlockItem implements ISteamItem, ICustomBlockEntityDataItem {
-
     public SteamStorageBaseItem(Block block, Properties properties) {
         super(block, properties);
     }

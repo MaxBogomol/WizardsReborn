@@ -13,7 +13,6 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class CooldownSensorBlock extends SensorBaseBlock {
-
     public CooldownSensorBlock(Properties properties) {
         super(properties);
     }

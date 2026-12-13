@@ -11,7 +11,6 @@ import net.minecraft.world.level.material.Fluid;
 import java.awt.*;
 
 public class HoneyAlchemyPotion extends FluidAlchemyPotion {
-
     public HoneyAlchemyPotion(String id, Fluid fluid, Color color) {
         super(id, fluid, color);
     }
