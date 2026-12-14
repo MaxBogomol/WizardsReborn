@@ -31,7 +31,7 @@ repositories {
     maven { url = "https://cursemaven.com" }
     maven { url = "https://maven.theillusivec4.top/" }
     maven { url = "https://maven.blamejared.com" }
-    maven { url = "https://maven.ithundxr.dev/mirror/" }
+    maven { url = "https://maven.tterrag.com/" }
 }
 
 version = "${minecraft_version}-${mod_version}"
