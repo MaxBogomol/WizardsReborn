@@ -54,7 +54,7 @@ public class WizardsRebornClientConfig {
         builder.comment("Numerical").push("numerical");
         NUMERICAL_WISSEN = builder.comment("Enable numerical wissen.").define("wissen", false);
         NUMERICAL_COOLDOWN = builder.comment("Enable numerical cooldown.").define("cooldown", false);
-        SHOW_LIGHT_NAME = builder.comment("Enable show light name.").define("light", false);
+        SHOW_LIGHT_NAME = builder.comment("Enable showing the light name.").define("light", false);
         NUMERICAL_EXPERIENCE = builder.comment("Enable numerical experience.").define("experience", false);
         NUMERICAL_HEAT = builder.comment("Enable numerical heat.").define("heat", false);
         NUMERICAL_FLUID = builder.comment("Enable numerical fluid.").define("fluid", true);
@@ -63,10 +63,10 @@ public class WizardsRebornClientConfig {
 
         builder.comment("Overlay").push("overlay");
         builder.comment("Arcane Wand").push("arcaneWand");
-        ARCANE_WAND_OVERLAY_UP = builder.comment("Enable display HUD on top.").define("up", true);
-        ARCANE_WAND_OVERLAY_RIGHT = builder.comment("Enable display HUD on right.").define("right", false);
-        ARCANE_WAND_OVERLAY_SIDE_HUD = builder.comment("Enable side display HUD.").define("sideHud", false);
-        ARCANE_WAND_OVERLAY_SIDE_BAR = builder.comment("Enable side display bar.").define("sideBar", false);
+        ARCANE_WAND_OVERLAY_UP = builder.comment("Enable displaying HUD on top.").define("up", true);
+        ARCANE_WAND_OVERLAY_RIGHT = builder.comment("Enable displaying HUD on right.").define("right", false);
+        ARCANE_WAND_OVERLAY_SIDE_HUD = builder.comment("Enable side displaying HUD.").define("sideHud", false);
+        ARCANE_WAND_OVERLAY_SIDE_BAR = builder.comment("Enable side displaying bar.").define("sideBar", false);
         ARCANE_WAND_OVERLAY_HORIZONTAL_BAR = builder.comment("Enable horizontal bar.").define("horizontalBar", false);
         ARCANE_WAND_OVERLAY_X_OFFSET = builder.comment("HUD X offset.").define("xOffset", 0);
         ARCANE_WAND_OVERLAY_Y_OFFSET = builder.comment("HUD Y offset.").define("yOffset", 0);
@@ -76,10 +76,10 @@ public class WizardsRebornClientConfig {
         ARCANE_WAND_OVERLAY_BAR_Y_OFFSET = builder.comment("Bar Y offset.").define("barYOffset", 0);
         ARCANE_WAND_OVERLAY_SECOND_HUD_FREE = builder.comment("Enable second HUD free offset.").define("secondHudFree", false);
         ARCANE_WAND_OVERLAY_BAR_FREE = builder.comment("Enable bar free offset.").define("barFree", false);
-        ARCANE_WAND_OVERLAY_COOLDOWN_TEXT = builder.comment("Enable draw cooldown in HUD.").define("cooldownText", false);
-        ARCANE_WAND_OVERLAY_WISSEN_TEXT = builder.comment("Enable draw wissen in HUD.").define("wissenText", false);
+        ARCANE_WAND_OVERLAY_COOLDOWN_TEXT = builder.comment("Enable drawing cooldown in HUD.").define("cooldownText", false);
+        ARCANE_WAND_OVERLAY_WISSEN_TEXT = builder.comment("Enable drawing wissen in HUD.").define("wissenText", false);
         ARCANE_WAND_OVERLAY_REVERSE_BAR = builder.comment("Enable reverse bar.").define("reverseBar", false);
-        ARCANE_WAND_OVERLAY_SHOW_EMPTY = builder.comment("Enable show empty spells in bar.").define("showEmptySpells", true);
+        ARCANE_WAND_OVERLAY_SHOW_EMPTY = builder.comment("Enable showing the empty spells in bar.").define("showEmptySpells", true);
         builder.pop();
         builder.pop();
     }
