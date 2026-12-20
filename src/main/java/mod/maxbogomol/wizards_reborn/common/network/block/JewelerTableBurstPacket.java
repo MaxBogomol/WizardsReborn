@@ -47,7 +47,7 @@ public class JewelerTableBurstPacket extends ClientPacket {
         this.velY = velY;
 
         this.r = r;
-        this.g = b;
+        this.g = g;
         this.b = b;
 
         this.isParticle = isParticle;
