@@ -96,8 +96,8 @@ public class SaltTorchBlockEntity extends ExposedBlockSimpleInventory implements
 
             if (random.nextFloat() < 0.5) {
                 ParticleBuilder.create(FluffyFurParticles.SPARKLE)
-                        .setBehavior(ParticleBehavior.create(90, 0, 0)
-                                .setXSpinData(SpinParticleData.create().randomOffsetDegrees(-25, 25).build())
+                        .setBehavior(ParticleBehavior.create()
+                                .setXSpinData(SpinParticleData.create().setSpinOffsetDegrees(90).randomOffsetDegrees(-25, 25).build())
                                 .setYSpinData(SpinParticleData.create().randomOffsetDegrees(-25, 25).build())
                                 .setZSpinData(SpinParticleData.create().randomOffset().randomSpin(0.05f).build())
                                 .build())
@@ -109,7 +109,7 @@ public class SaltTorchBlockEntity extends ExposedBlockSimpleInventory implements
             }
             if (random.nextFloat() < 0.45) {
                 ParticleBuilder.create(random.nextFloat() < 0.3 ? FluffyFurParticles.TINY_STAR : FluffyFurParticles.SPARKLE)
-                        .setBehavior(ParticleBehavior.create(0, 0, 0).enableCamera().enableSided()
+                        .setBehavior(ParticleBehavior.create().enableCamera().enableSided()
                                 .setXSpinData(SpinParticleData.create().randomOffsetDegrees(-20, 20).build())
                                 .setYSpinData(SpinParticleData.create().randomOffsetDegrees(-20, 20).build())
                                 .setZSpinData(SpinParticleData.create().randomOffset().randomSpin(0.05f).build())

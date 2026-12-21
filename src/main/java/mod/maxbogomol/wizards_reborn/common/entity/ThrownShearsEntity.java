@@ -243,8 +243,8 @@ public class ThrownShearsEntity extends ThrowableItemProjectile {
                     if (player != null) {
                         int right = getIsRight() ? 1 : -1;
                         ParticleBuilder.create(WizardsRebornParticles.THROWN_SHEARS_CUT)
-                                .setBehavior(ParticleBehavior.create(90, 0, 0)
-                                        .setXSpinData(SpinParticleData.create().randomOffsetDegrees(-15, 15).build())
+                                .setBehavior(ParticleBehavior.create()
+                                        .setXSpinData(SpinParticleData.create().setSpinOffsetDegrees(90).randomOffsetDegrees(-15, 15).build())
                                         .setYSpinData(SpinParticleData.create().randomOffsetDegrees(-15, 15).build())
                                         .setZSpinData(SpinParticleData.create(-0.5f * right, -2 * right).randomOffset().build())
                                         .build())

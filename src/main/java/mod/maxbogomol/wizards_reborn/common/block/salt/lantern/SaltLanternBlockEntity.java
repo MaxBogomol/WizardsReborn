@@ -96,7 +96,7 @@ public class SaltLanternBlockEntity extends SaltTorchBlockEntity {
             }
             if (random.nextFloat() < 0.45) {
                 ParticleBuilder.create(random.nextFloat() < 0.3 ? FluffyFurParticles.TINY_STAR : FluffyFurParticles.SPARKLE)
-                        .setBehavior(ParticleBehavior.create(0, 0, 0).enableCamera().enableSided()
+                        .setBehavior(ParticleBehavior.create().enableCamera().enableSided()
                                 .setXSpinData(SpinParticleData.create().randomOffsetDegrees(-20, 20).build())
                                 .setYSpinData(SpinParticleData.create().randomOffsetDegrees(-20, 20).build())
                                 .setZSpinData(SpinParticleData.create().randomOffset().randomSpin(0.05f).build())
