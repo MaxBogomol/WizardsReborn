@@ -1,7 +1,7 @@
 {
   "type": "wizards_reborn:wissen_crystallizer",
   "output": {
-    "item": "wizards_reborn:white_arcane_lumos",
+    "item": "wizards_reborn:light_blue_arcane_lumos",
     "count": 1
   },
   "wissen": 100,

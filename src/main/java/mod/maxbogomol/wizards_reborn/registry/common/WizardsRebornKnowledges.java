@@ -38,7 +38,7 @@ public class WizardsRebornKnowledges {
     public static ItemTagKnowledge ARCANE_GOLD_TOOLS = new ItemTagKnowledge(WizardsReborn.MOD_ID+":arcane_gold_tools", false, 5, WizardsRebornItemTags.ARCANE_GOLD_TOOLS, new ItemStack(WizardsRebornItems.ARCANE_GOLD_PICKAXE.get()));
     public static ItemTagKnowledge SCYTHES = new ItemTagKnowledge(WizardsReborn.MOD_ID+":scythes", false, 5, WizardsRebornItemTags.SCYTHES, new ItemStack(WizardsRebornItems.ARCANE_GOLD_SCYTHE.get()));
     public static ItemKnowledge MUSIC_DISC_SHIMMER = new MusicDiscKnowledge(WizardsReborn.MOD_ID+":music_disc_shimmer", false, 8, WizardsRebornItems.MUSIC_DISC_SHIMMER.get());
-    public static ItemTagKnowledge ARCANE_LUMOS = new ItemTagKnowledge(WizardsReborn.MOD_ID+":arcane_lumos", false, 5, WizardsRebornItemTags.ARCANE_LUMOS, new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()));
+    public static ItemTagKnowledge ARCANE_LUMOS = new ItemTagKnowledge(WizardsReborn.MOD_ID+":arcane_lumos", false, 5, WizardsRebornItemTags.ARCANE_LUMOS, new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()));
     public static ItemTagKnowledge CRYSTALS_SEEDS = new ItemTagKnowledge(WizardsReborn.MOD_ID+":crystal_seeds", false, 3, WizardsRebornItemTags.CRYSTALS_SEEDS, new ItemStack(WizardsRebornItems.EARTH_CRYSTAL_SEED.get()));
     public static ItemKnowledge EARTH_CRYSTAL = new ItemKnowledge(WizardsReborn.MOD_ID+":earth_crystal", false, 5, WizardsRebornItems.EARTH_CRYSTAL.get());
     public static ItemKnowledge WATER_CRYSTAL = new ItemKnowledge(WizardsReborn.MOD_ID+":water_crystal", false, 5, WizardsRebornItems.WATER_CRYSTAL.get());

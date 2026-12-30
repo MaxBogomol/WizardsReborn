@@ -667,7 +667,7 @@ public class ArcanemiconChapters {
                         new BlockEntry(new ItemStack(WizardsRebornItems.COSMIC_ARCANE_LUMOS.get()))
                 ),
                 new TextPage("wizards_reborn.arcanemicon.page.arcane_lumos.1"),
-                new WissenCrystallizerPage(new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()),
+                new WissenCrystallizerPage(new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()),
                         ARCANUM_ITEM, new ItemStack(Items.GLOWSTONE_DUST), new ItemStack(Items.GLOWSTONE_DUST)
                 ),
                 new WissenCrystallizerPage(new ItemStack(WizardsRebornItems.RAINBOW_ARCANE_LUMOS.get(), 8),
@@ -676,24 +676,24 @@ public class ArcanemiconChapters {
                         new ItemStack(WizardsRebornItems.BLUE_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.PURPLE_ARCANE_LUMOS.get())
                 ),
                 new WissenCrystallizerPage(new ItemStack(WizardsRebornItems.COSMIC_ARCANE_LUMOS.get()),
-                        new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), new ItemStack(Items.GLOWSTONE_DUST), new ItemStack(Items.AMETHYST_SHARD)
+                        new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), new ItemStack(Items.GLOWSTONE_DUST), new ItemStack(Items.AMETHYST_SHARD)
                 ),
-                new CraftingTablePage(new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), new ItemStack(Items.WHITE_DYE)),
-                new CraftingTablePage(new ItemStack(WizardsRebornItems.LIGHT_GRAY_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), new ItemStack(Items.LIGHT_GRAY_DYE)),
-                new CraftingTablePage(new ItemStack(WizardsRebornItems.GRAY_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), new ItemStack(Items.GRAY_DYE)),
-                new CraftingTablePage(new ItemStack(WizardsRebornItems.BLACK_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), new ItemStack(Items.BLACK_DYE)),
-                new CraftingTablePage(new ItemStack(WizardsRebornItems.BROWN_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), new ItemStack(Items.BROWN_DYE)),
-                new CraftingTablePage(new ItemStack(WizardsRebornItems.RED_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), new ItemStack(Items.RED_DYE)),
-                new CraftingTablePage(new ItemStack(WizardsRebornItems.ORANGE_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), new ItemStack(Items.ORANGE_DYE)),
-                new CraftingTablePage(new ItemStack(WizardsRebornItems.YELLOW_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), new ItemStack(Items.YELLOW_DYE)),
-                new CraftingTablePage(new ItemStack(WizardsRebornItems.LIME_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), new ItemStack(Items.LIME_DYE)),
-                new CraftingTablePage(new ItemStack(WizardsRebornItems.GREEN_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), new ItemStack(Items.GREEN_DYE)),
-                new CraftingTablePage(new ItemStack(WizardsRebornItems.CYAN_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), new ItemStack(Items.CYAN_DYE)),
-                new CraftingTablePage(new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), new ItemStack(Items.LIGHT_BLUE_DYE)),
-                new CraftingTablePage(new ItemStack(WizardsRebornItems.BLUE_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), new ItemStack(Items.BLUE_DYE)),
-                new CraftingTablePage(new ItemStack(WizardsRebornItems.PURPLE_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), new ItemStack(Items.PURPLE_DYE)),
-                new CraftingTablePage(new ItemStack(WizardsRebornItems.MAGENTA_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), new ItemStack(Items.MAGENTA_DYE)),
-                new CraftingTablePage(new ItemStack(WizardsRebornItems.PINK_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), new ItemStack(Items.PINK_DYE))
+                new CraftingTablePage(new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), new ItemStack(Items.WHITE_DYE)),
+                new CraftingTablePage(new ItemStack(WizardsRebornItems.LIGHT_GRAY_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), new ItemStack(Items.LIGHT_GRAY_DYE)),
+                new CraftingTablePage(new ItemStack(WizardsRebornItems.GRAY_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), new ItemStack(Items.GRAY_DYE)),
+                new CraftingTablePage(new ItemStack(WizardsRebornItems.BLACK_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), new ItemStack(Items.BLACK_DYE)),
+                new CraftingTablePage(new ItemStack(WizardsRebornItems.BROWN_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), new ItemStack(Items.BROWN_DYE)),
+                new CraftingTablePage(new ItemStack(WizardsRebornItems.RED_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), new ItemStack(Items.RED_DYE)),
+                new CraftingTablePage(new ItemStack(WizardsRebornItems.ORANGE_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), new ItemStack(Items.ORANGE_DYE)),
+                new CraftingTablePage(new ItemStack(WizardsRebornItems.YELLOW_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), new ItemStack(Items.YELLOW_DYE)),
+                new CraftingTablePage(new ItemStack(WizardsRebornItems.LIME_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), new ItemStack(Items.LIME_DYE)),
+                new CraftingTablePage(new ItemStack(WizardsRebornItems.GREEN_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), new ItemStack(Items.GREEN_DYE)),
+                new CraftingTablePage(new ItemStack(WizardsRebornItems.CYAN_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), new ItemStack(Items.CYAN_DYE)),
+                new CraftingTablePage(new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), new ItemStack(Items.LIGHT_BLUE_DYE)),
+                new CraftingTablePage(new ItemStack(WizardsRebornItems.BLUE_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), new ItemStack(Items.BLUE_DYE)),
+                new CraftingTablePage(new ItemStack(WizardsRebornItems.PURPLE_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), new ItemStack(Items.PURPLE_DYE)),
+                new CraftingTablePage(new ItemStack(WizardsRebornItems.MAGENTA_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), new ItemStack(Items.MAGENTA_DYE)),
+                new CraftingTablePage(new ItemStack(WizardsRebornItems.PINK_ARCANE_LUMOS.get()), new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), new ItemStack(Items.PINK_DYE))
         );
 
         CRYSTALS = new Chapter("wizards_reborn.arcanemicon.chapter.crystals",
@@ -1867,7 +1867,7 @@ public class ArcanemiconChapters {
                         new IndexEntry(WISSEN_CRYSTALLIZER, new ItemStack(WizardsRebornItems.WISSEN_CRYSTALLIZER.get()), WizardsRebornKnowledges.ARCANE_GOLD),
                         new IndexEntry(ARCANE_WORKBENCH, new ItemStack(WizardsRebornItems.ARCANE_WORKBENCH.get()), WizardsRebornKnowledges.ARCANE_GOLD),
                         new IndexEntry(MUSIC_DISC_SHIMMER, new ItemStack(WizardsRebornItems.MUSIC_DISC_SHIMMER.get()), WizardsRebornKnowledges.WISSEN_CRYSTALLIZER),
-                        new IndexEntry(ARCANE_LUMOS, new ItemStack(WizardsRebornItems.WHITE_ARCANE_LUMOS.get()), WizardsRebornKnowledges.WISSEN_CRYSTALLIZER),
+                        new IndexEntry(ARCANE_LUMOS, new ItemStack(WizardsRebornItems.LIGHT_BLUE_ARCANE_LUMOS.get()), WizardsRebornKnowledges.WISSEN_CRYSTALLIZER),
                         new IndexEntry(CRYSTALS, new ItemStack(WizardsRebornItems.EARTH_CRYSTAL.get()), WizardsRebornKnowledges.WISSEN_CRYSTALLIZER)
                 ),
                 new IndexPage(
