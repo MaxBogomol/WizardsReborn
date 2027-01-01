@@ -96,6 +96,7 @@ dependencies {
     compileOnly fg.deobf("curse.maven:lodestone-616457:${lodestone_version}")
     compileOnly fg.deobf("curse.maven:embers-rekindled-300777:${embers_rekindled_version}")
 
+    runtimeOnly fg.deobf("net.mezzdev.config:mezz_config-${minecraft_version}-forge:${mezz_config_version}")
     runtimeOnly fg.deobf("curse.maven:embeddium-908741:${embeddium_version}")
     runtimeOnly fg.deobf("curse.maven:oculus-581495:${oculus_version}")
     runtimeOnly fg.deobf("curse.maven:fusion-connected-textures-854949:${fusion_version}")
