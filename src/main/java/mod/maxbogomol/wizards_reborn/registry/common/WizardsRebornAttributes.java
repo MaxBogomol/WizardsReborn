@@ -3,7 +3,6 @@ package mod.maxbogomol.wizards_reborn.registry.common;
 import mod.maxbogomol.fluffy_fur.client.tooltip.AttributeTooltipModifier;
 import mod.maxbogomol.fluffy_fur.client.tooltip.TooltipModifierHandler;
 import mod.maxbogomol.wizards_reborn.WizardsReborn;
-import mod.maxbogomol.wizards_reborn.common.item.equipment.ScytheItem;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.ai.attributes.Attribute;
@@ -50,11 +49,6 @@ public class WizardsRebornAttributes {
     public static class ClientRegistryEvents {
         @SubscribeEvent
         public static void registerAttributeModifiers(FMLClientSetupEvent event) {
-            TooltipModifierHandler.register(new AttributeTooltipModifier() {
-                public boolean isToolBase(AttributeModifier modifier, Player player, TooltipFlag flag) {
-                    return modifier.getId().equals(ScytheItem.BASE_ENTITY_REACH_UUID);
-                }
-            });
             TooltipModifierHandler.register(new AttributeTooltipModifier() {
                 public boolean isModifiable(Attribute key, AttributeModifier modifier, Player player, TooltipFlag flag) {
                     return key.equals(WISSEN_DISCOUNT.get());

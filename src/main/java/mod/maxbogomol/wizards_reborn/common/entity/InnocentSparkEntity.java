@@ -2,10 +2,10 @@ package mod.maxbogomol.wizards_reborn.common.entity;
 
 import mod.maxbogomol.fluffy_fur.client.render.trail.TrailPointBuilder;
 import mod.maxbogomol.fluffy_fur.common.damage.DamageHandler;
+import mod.maxbogomol.fluffy_fur.common.item.equipment.ScytheItem;
 import mod.maxbogomol.fluffy_fur.util.RenderUtil;
 import mod.maxbogomol.wizards_reborn.WizardsReborn;
 import mod.maxbogomol.wizards_reborn.api.crystalritual.CrystalRitual;
-import mod.maxbogomol.wizards_reborn.common.item.equipment.ScytheItem;
 import mod.maxbogomol.wizards_reborn.common.item.equipment.arcanewood.ArcaneWoodTools;
 import mod.maxbogomol.wizards_reborn.registry.common.damage.WizardsRebornDamageTypes;
 import mod.maxbogomol.wizards_reborn.registry.common.entity.WizardsRebornEntities;
